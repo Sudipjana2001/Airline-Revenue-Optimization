@@ -1,0 +1,2701 @@
+Date,Flight Number,Competitor,Fare Class,Price
+2025-05-22,FL100,Delta,Economy,359.97
+2025-05-22,FL100,Delta,Premium Economy,357.01
+2025-05-22,FL100,Delta,Business,302.36
+2025-05-22,FL100,United,Economy,106.89
+2025-05-22,FL100,United,Premium Economy,468.8
+2025-05-22,FL100,United,Business,290.82
+2025-05-22,FL100,Southwest,Economy,278.03
+2025-05-22,FL100,Southwest,Premium Economy,141.87
+2025-05-22,FL100,Southwest,Business,164.09
+2025-05-23,FL100,Delta,Economy,116.47
+2025-05-23,FL100,Delta,Premium Economy,508.38
+2025-05-23,FL100,Delta,Business,495.21
+2025-05-23,FL100,United,Economy,233.68
+2025-05-23,FL100,United,Premium Economy,425.57
+2025-05-23,FL100,United,Business,413.39
+2025-05-23,FL100,Southwest,Economy,388.2
+2025-05-23,FL100,Southwest,Premium Economy,386.8
+2025-05-23,FL100,Southwest,Business,99.18
+2025-05-24,FL100,Delta,Economy,159.08
+2025-05-24,FL100,Delta,Premium Economy,305.07
+2025-05-24,FL100,Delta,Business,393.56
+2025-05-24,FL100,United,Economy,150.73
+2025-05-24,FL100,United,Premium Economy,303.79
+2025-05-24,FL100,United,Business,184.11
+2025-05-24,FL100,Southwest,Economy,116.58
+2025-05-24,FL100,Southwest,Premium Economy,146.3
+2025-05-24,FL100,Southwest,Business,178.7
+2025-05-25,FL100,Delta,Economy,350.08
+2025-05-25,FL100,Delta,Premium Economy,429.96
+2025-05-25,FL100,Delta,Business,163.0
+2025-05-25,FL100,United,Economy,462.57
+2025-05-25,FL100,United,Premium Economy,215.86
+2025-05-25,FL100,United,Business,323.06
+2025-05-25,FL100,Southwest,Economy,261.03
+2025-05-25,FL100,Southwest,Premium Economy,149.75
+2025-05-25,FL100,Southwest,Business,487.43
+2025-05-26,FL100,Delta,Economy,275.42
+2025-05-26,FL100,Delta,Premium Economy,195.56
+2025-05-26,FL100,Delta,Business,215.97
+2025-05-26,FL100,United,Economy,225.02
+2025-05-26,FL100,United,Premium Economy,497.49
+2025-05-26,FL100,United,Business,117.41
+2025-05-26,FL100,Southwest,Economy,270.12
+2025-05-26,FL100,Southwest,Premium Economy,177.16
+2025-05-26,FL100,Southwest,Business,260.3
+2025-05-27,FL100,Delta,Economy,222.58
+2025-05-27,FL100,Delta,Premium Economy,151.0
+2025-05-27,FL100,Delta,Business,190.37
+2025-05-27,FL100,United,Economy,248.74
+2025-05-27,FL100,United,Premium Economy,406.34
+2025-05-27,FL100,United,Business,400.02
+2025-05-27,FL100,Southwest,Economy,396.42
+2025-05-27,FL100,Southwest,Premium Economy,353.42
+2025-05-27,FL100,Southwest,Business,444.01
+2025-05-28,FL100,Delta,Economy,114.47
+2025-05-28,FL100,Delta,Premium Economy,292.14
+2025-05-28,FL100,Delta,Business,289.03
+2025-05-28,FL100,United,Economy,438.23
+2025-05-28,FL100,United,Premium Economy,125.96
+2025-05-28,FL100,United,Business,451.59
+2025-05-28,FL100,Southwest,Economy,172.85
+2025-05-28,FL100,Southwest,Premium Economy,514.7
+2025-05-28,FL100,Southwest,Business,326.56
+2025-05-29,FL100,Delta,Economy,463.72
+2025-05-29,FL100,Delta,Premium Economy,453.4
+2025-05-29,FL100,Delta,Business,352.62
+2025-05-29,FL100,United,Economy,321.53
+2025-05-29,FL100,United,Premium Economy,332.81
+2025-05-29,FL100,United,Business,483.23
+2025-05-29,FL100,Southwest,Economy,217.86
+2025-05-29,FL100,Southwest,Premium Economy,255.22
+2025-05-29,FL100,Southwest,Business,188.95
+2025-05-30,FL100,Delta,Economy,142.11
+2025-05-30,FL100,Delta,Premium Economy,322.96
+2025-05-30,FL100,Delta,Business,512.98
+2025-05-30,FL100,United,Economy,489.97
+2025-05-30,FL100,United,Premium Economy,414.41
+2025-05-30,FL100,United,Business,177.87
+2025-05-30,FL100,Southwest,Economy,169.28
+2025-05-30,FL100,Southwest,Premium Economy,246.46
+2025-05-30,FL100,Southwest,Business,104.26
+2025-05-31,FL100,Delta,Economy,450.63
+2025-05-31,FL100,Delta,Premium Economy,400.78
+2025-05-31,FL100,Delta,Business,347.16
+2025-05-31,FL100,United,Economy,391.82
+2025-05-31,FL100,United,Premium Economy,227.52
+2025-05-31,FL100,United,Business,373.09
+2025-05-31,FL100,Southwest,Economy,244.97
+2025-05-31,FL100,Southwest,Premium Economy,307.32
+2025-05-31,FL100,Southwest,Business,165.09
+2025-06-01,FL100,Delta,Economy,172.76
+2025-06-01,FL100,Delta,Premium Economy,284.6
+2025-06-01,FL100,Delta,Business,183.88
+2025-06-01,FL100,United,Economy,439.86
+2025-06-01,FL100,United,Premium Economy,356.1
+2025-06-01,FL100,United,Business,478.93
+2025-06-01,FL100,Southwest,Economy,249.79
+2025-06-01,FL100,Southwest,Premium Economy,414.0
+2025-06-01,FL100,Southwest,Business,294.48
+2025-06-02,FL100,Delta,Economy,133.98
+2025-06-02,FL100,Delta,Premium Economy,433.75
+2025-06-02,FL100,Delta,Business,220.28
+2025-06-02,FL100,United,Economy,133.39
+2025-06-02,FL100,United,Premium Economy,328.62
+2025-06-02,FL100,United,Business,209.11
+2025-06-02,FL100,Southwest,Economy,332.2
+2025-06-02,FL100,Southwest,Premium Economy,145.2
+2025-06-02,FL100,Southwest,Business,429.73
+2025-06-03,FL100,Delta,Economy,224.1
+2025-06-03,FL100,Delta,Premium Economy,312.9
+2025-06-03,FL100,Delta,Business,252.16
+2025-06-03,FL100,United,Economy,467.16
+2025-06-03,FL100,United,Premium Economy,287.49
+2025-06-03,FL100,United,Business,311.04
+2025-06-03,FL100,Southwest,Economy,332.61
+2025-06-03,FL100,Southwest,Premium Economy,473.39
+2025-06-03,FL100,Southwest,Business,275.27
+2025-06-04,FL100,Delta,Economy,503.93
+2025-06-04,FL100,Delta,Premium Economy,147.02
+2025-06-04,FL100,Delta,Business,157.74
+2025-06-04,FL100,United,Economy,352.03
+2025-06-04,FL100,United,Premium Economy,325.25
+2025-06-04,FL100,United,Business,262.89
+2025-06-04,FL100,Southwest,Economy,508.8
+2025-06-04,FL100,Southwest,Premium Economy,329.04
+2025-06-04,FL100,Southwest,Business,168.32
+2025-06-05,FL100,Delta,Economy,331.27
+2025-06-05,FL100,Delta,Premium Economy,319.37
+2025-06-05,FL100,Delta,Business,386.13
+2025-06-05,FL100,United,Economy,191.49
+2025-06-05,FL100,United,Premium Economy,387.36
+2025-06-05,FL100,United,Business,166.13
+2025-06-05,FL100,Southwest,Economy,424.54
+2025-06-05,FL100,Southwest,Premium Economy,335.13
+2025-06-05,FL100,Southwest,Business,369.07
+2025-06-06,FL100,Delta,Economy,473.79
+2025-06-06,FL100,Delta,Premium Economy,165.59
+2025-06-06,FL100,Delta,Business,164.12
+2025-06-06,FL100,United,Economy,182.34
+2025-06-06,FL100,United,Premium Economy,488.64
+2025-06-06,FL100,United,Business,304.25
+2025-06-06,FL100,Southwest,Economy,215.87
+2025-06-06,FL100,Southwest,Premium Economy,459.07
+2025-06-06,FL100,Southwest,Business,242.65
+2025-06-07,FL100,Delta,Economy,203.25
+2025-06-07,FL100,Delta,Premium Economy,119.57
+2025-06-07,FL100,Delta,Business,190.97
+2025-06-07,FL100,United,Economy,337.2
+2025-06-07,FL100,United,Premium Economy,223.28
+2025-06-07,FL100,United,Business,300.48
+2025-06-07,FL100,Southwest,Economy,90.43
+2025-06-07,FL100,Southwest,Premium Economy,192.52
+2025-06-07,FL100,Southwest,Business,105.31
+2025-06-08,FL100,Delta,Economy,409.98
+2025-06-08,FL100,Delta,Premium Economy,122.28
+2025-06-08,FL100,Delta,Business,249.54
+2025-06-08,FL100,United,Economy,223.3
+2025-06-08,FL100,United,Premium Economy,129.47
+2025-06-08,FL100,United,Business,505.95
+2025-06-08,FL100,Southwest,Economy,235.49
+2025-06-08,FL100,Southwest,Premium Economy,260.92
+2025-06-08,FL100,Southwest,Business,172.72
+2025-06-09,FL100,Delta,Economy,273.3
+2025-06-09,FL100,Delta,Premium Economy,417.56
+2025-06-09,FL100,Delta,Business,328.02
+2025-06-09,FL100,United,Economy,391.01
+2025-06-09,FL100,United,Premium Economy,294.24
+2025-06-09,FL100,United,Business,289.81
+2025-06-09,FL100,Southwest,Economy,102.21
+2025-06-09,FL100,Southwest,Premium Economy,284.05
+2025-06-09,FL100,Southwest,Business,360.18
+2025-06-10,FL100,Delta,Economy,389.39
+2025-06-10,FL100,Delta,Premium Economy,388.62
+2025-06-10,FL100,Delta,Business,176.55
+2025-06-10,FL100,United,Economy,352.36
+2025-06-10,FL100,United,Premium Economy,516.98
+2025-06-10,FL100,United,Business,158.53
+2025-06-10,FL100,Southwest,Economy,300.99
+2025-06-10,FL100,Southwest,Premium Economy,165.04
+2025-06-10,FL100,Southwest,Business,231.26
+2025-06-11,FL100,Delta,Economy,229.67
+2025-06-11,FL100,Delta,Premium Economy,243.48
+2025-06-11,FL100,Delta,Business,500.54
+2025-06-11,FL100,United,Economy,206.35
+2025-06-11,FL100,United,Premium Economy,498.68
+2025-06-11,FL100,United,Business,207.41
+2025-06-11,FL100,Southwest,Economy,484.55
+2025-06-11,FL100,Southwest,Premium Economy,164.64
+2025-06-11,FL100,Southwest,Business,366.63
+2025-06-12,FL100,Delta,Economy,441.24
+2025-06-12,FL100,Delta,Premium Economy,364.23
+2025-06-12,FL100,Delta,Business,268.43
+2025-06-12,FL100,United,Economy,265.55
+2025-06-12,FL100,United,Premium Economy,409.47
+2025-06-12,FL100,United,Business,394.74
+2025-06-12,FL100,Southwest,Economy,510.78
+2025-06-12,FL100,Southwest,Premium Economy,434.66
+2025-06-12,FL100,Southwest,Business,365.05
+2025-06-13,FL100,Delta,Economy,156.07
+2025-06-13,FL100,Delta,Premium Economy,386.44
+2025-06-13,FL100,Delta,Business,198.73
+2025-06-13,FL100,United,Economy,92.97
+2025-06-13,FL100,United,Premium Economy,416.6
+2025-06-13,FL100,United,Business,514.94
+2025-06-13,FL100,Southwest,Economy,190.23
+2025-06-13,FL100,Southwest,Premium Economy,212.93
+2025-06-13,FL100,Southwest,Business,405.84
+2025-06-14,FL100,Delta,Economy,351.76
+2025-06-14,FL100,Delta,Premium Economy,146.04
+2025-06-14,FL100,Delta,Business,304.87
+2025-06-14,FL100,United,Economy,448.87
+2025-06-14,FL100,United,Premium Economy,318.12
+2025-06-14,FL100,United,Business,378.55
+2025-06-14,FL100,Southwest,Economy,269.38
+2025-06-14,FL100,Southwest,Premium Economy,150.75
+2025-06-14,FL100,Southwest,Business,425.23
+2025-06-15,FL100,Delta,Economy,242.46
+2025-06-15,FL100,Delta,Premium Economy,318.69
+2025-06-15,FL100,Delta,Business,170.44
+2025-06-15,FL100,United,Economy,260.82
+2025-06-15,FL100,United,Premium Economy,167.4
+2025-06-15,FL100,United,Business,285.46
+2025-06-15,FL100,Southwest,Economy,188.89
+2025-06-15,FL100,Southwest,Premium Economy,248.43
+2025-06-15,FL100,Southwest,Business,401.06
+2025-06-16,FL100,Delta,Economy,382.61
+2025-06-16,FL100,Delta,Premium Economy,386.18
+2025-06-16,FL100,Delta,Business,99.47
+2025-06-16,FL100,United,Economy,94.13
+2025-06-16,FL100,United,Premium Economy,226.03
+2025-06-16,FL100,United,Business,98.83
+2025-06-16,FL100,Southwest,Economy,200.02
+2025-06-16,FL100,Southwest,Premium Economy,494.03
+2025-06-16,FL100,Southwest,Business,257.16
+2025-06-17,FL100,Delta,Economy,117.55
+2025-06-17,FL100,Delta,Premium Economy,177.8
+2025-06-17,FL100,Delta,Business,175.56
+2025-06-17,FL100,United,Economy,139.7
+2025-06-17,FL100,United,Premium Economy,423.67
+2025-06-17,FL100,United,Business,130.67
+2025-06-17,FL100,Southwest,Economy,195.1
+2025-06-17,FL100,Southwest,Premium Economy,410.98
+2025-06-17,FL100,Southwest,Business,444.78
+2025-06-18,FL100,Delta,Economy,407.44
+2025-06-18,FL100,Delta,Premium Economy,371.27
+2025-06-18,FL100,Delta,Business,159.55
+2025-06-18,FL100,United,Economy,290.79
+2025-06-18,FL100,United,Premium Economy,337.45
+2025-06-18,FL100,United,Business,162.6
+2025-06-18,FL100,Southwest,Economy,178.44
+2025-06-18,FL100,Southwest,Premium Economy,265.64
+2025-06-18,FL100,Southwest,Business,230.29
+2025-06-19,FL100,Delta,Economy,276.41
+2025-06-19,FL100,Delta,Premium Economy,270.24
+2025-06-19,FL100,Delta,Business,438.45
+2025-06-19,FL100,United,Economy,398.71
+2025-06-19,FL100,United,Premium Economy,501.69
+2025-06-19,FL100,United,Business,383.22
+2025-06-19,FL100,Southwest,Economy,271.67
+2025-06-19,FL100,Southwest,Premium Economy,337.52
+2025-06-19,FL100,Southwest,Business,271.09
+2025-06-20,FL100,Delta,Economy,289.91
+2025-06-20,FL100,Delta,Premium Economy,105.12
+2025-06-20,FL100,Delta,Business,112.57
+2025-06-20,FL100,United,Economy,463.46
+2025-06-20,FL100,United,Premium Economy,363.86
+2025-06-20,FL100,United,Business,458.33
+2025-06-20,FL100,Southwest,Economy,501.6
+2025-06-20,FL100,Southwest,Premium Economy,417.89
+2025-06-20,FL100,Southwest,Business,298.01
+2025-05-22,FL101,Delta,Economy,297.91
+2025-05-22,FL101,Delta,Premium Economy,355.12
+2025-05-22,FL101,Delta,Business,428.22
+2025-05-22,FL101,United,Economy,514.54
+2025-05-22,FL101,United,Premium Economy,393.28
+2025-05-22,FL101,United,Business,246.61
+2025-05-22,FL101,Southwest,Economy,376.89
+2025-05-22,FL101,Southwest,Premium Economy,151.9
+2025-05-22,FL101,Southwest,Business,205.55
+2025-05-23,FL101,Delta,Economy,166.1
+2025-05-23,FL101,Delta,Premium Economy,148.37
+2025-05-23,FL101,Delta,Business,517.35
+2025-05-23,FL101,United,Economy,407.57
+2025-05-23,FL101,United,Premium Economy,126.64
+2025-05-23,FL101,United,Business,208.09
+2025-05-23,FL101,Southwest,Economy,433.62
+2025-05-23,FL101,Southwest,Premium Economy,388.84
+2025-05-23,FL101,Southwest,Business,160.98
+2025-05-24,FL101,Delta,Economy,431.63
+2025-05-24,FL101,Delta,Premium Economy,437.83
+2025-05-24,FL101,Delta,Business,354.76
+2025-05-24,FL101,United,Economy,256.16
+2025-05-24,FL101,United,Premium Economy,235.65
+2025-05-24,FL101,United,Business,372.74
+2025-05-24,FL101,Southwest,Economy,210.25
+2025-05-24,FL101,Southwest,Premium Economy,98.75
+2025-05-24,FL101,Southwest,Business,326.04
+2025-05-25,FL101,Delta,Economy,324.6
+2025-05-25,FL101,Delta,Premium Economy,130.7
+2025-05-25,FL101,Delta,Business,263.05
+2025-05-25,FL101,United,Economy,314.05
+2025-05-25,FL101,United,Premium Economy,173.07
+2025-05-25,FL101,United,Business,489.14
+2025-05-25,FL101,Southwest,Economy,338.43
+2025-05-25,FL101,Southwest,Premium Economy,435.56
+2025-05-25,FL101,Southwest,Business,266.2
+2025-05-26,FL101,Delta,Economy,365.55
+2025-05-26,FL101,Delta,Premium Economy,348.5
+2025-05-26,FL101,Delta,Business,516.69
+2025-05-26,FL101,United,Economy,294.12
+2025-05-26,FL101,United,Premium Economy,188.92
+2025-05-26,FL101,United,Business,194.33
+2025-05-26,FL101,Southwest,Economy,427.72
+2025-05-26,FL101,Southwest,Premium Economy,221.52
+2025-05-26,FL101,Southwest,Business,97.18
+2025-05-27,FL101,Delta,Economy,423.09
+2025-05-27,FL101,Delta,Premium Economy,285.64
+2025-05-27,FL101,Delta,Business,154.06
+2025-05-27,FL101,United,Economy,408.07
+2025-05-27,FL101,United,Premium Economy,353.18
+2025-05-27,FL101,United,Business,386.5
+2025-05-27,FL101,Southwest,Economy,370.4
+2025-05-27,FL101,Southwest,Premium Economy,336.73
+2025-05-27,FL101,Southwest,Business,185.65
+2025-05-28,FL101,Delta,Economy,176.75
+2025-05-28,FL101,Delta,Premium Economy,449.74
+2025-05-28,FL101,Delta,Business,210.36
+2025-05-28,FL101,United,Economy,445.02
+2025-05-28,FL101,United,Premium Economy,420.49
+2025-05-28,FL101,United,Business,400.08
+2025-05-28,FL101,Southwest,Economy,473.84
+2025-05-28,FL101,Southwest,Premium Economy,319.41
+2025-05-28,FL101,Southwest,Business,240.96
+2025-05-29,FL101,Delta,Economy,334.79
+2025-05-29,FL101,Delta,Premium Economy,481.67
+2025-05-29,FL101,Delta,Business,353.1
+2025-05-29,FL101,United,Economy,475.88
+2025-05-29,FL101,United,Premium Economy,142.1
+2025-05-29,FL101,United,Business,238.66
+2025-05-29,FL101,Southwest,Economy,144.67
+2025-05-29,FL101,Southwest,Premium Economy,383.26
+2025-05-29,FL101,Southwest,Business,491.8
+2025-05-30,FL101,Delta,Economy,382.64
+2025-05-30,FL101,Delta,Premium Economy,384.55
+2025-05-30,FL101,Delta,Business,421.69
+2025-05-30,FL101,United,Economy,416.33
+2025-05-30,FL101,United,Premium Economy,171.09
+2025-05-30,FL101,United,Business,326.41
+2025-05-30,FL101,Southwest,Economy,306.86
+2025-05-30,FL101,Southwest,Premium Economy,389.63
+2025-05-30,FL101,Southwest,Business,375.09
+2025-05-31,FL101,Delta,Economy,353.42
+2025-05-31,FL101,Delta,Premium Economy,344.61
+2025-05-31,FL101,Delta,Business,324.4
+2025-05-31,FL101,United,Economy,123.73
+2025-05-31,FL101,United,Premium Economy,392.8
+2025-05-31,FL101,United,Business,367.26
+2025-05-31,FL101,Southwest,Economy,210.54
+2025-05-31,FL101,Southwest,Premium Economy,170.25
+2025-05-31,FL101,Southwest,Business,462.4
+2025-06-01,FL101,Delta,Economy,239.55
+2025-06-01,FL101,Delta,Premium Economy,125.4
+2025-06-01,FL101,Delta,Business,467.85
+2025-06-01,FL101,United,Economy,412.8
+2025-06-01,FL101,United,Premium Economy,498.23
+2025-06-01,FL101,United,Business,174.62
+2025-06-01,FL101,Southwest,Economy,133.82
+2025-06-01,FL101,Southwest,Premium Economy,301.6
+2025-06-01,FL101,Southwest,Business,197.96
+2025-06-02,FL101,Delta,Economy,460.0
+2025-06-02,FL101,Delta,Premium Economy,178.8
+2025-06-02,FL101,Delta,Business,394.48
+2025-06-02,FL101,United,Economy,225.54
+2025-06-02,FL101,United,Premium Economy,316.5
+2025-06-02,FL101,United,Business,465.95
+2025-06-02,FL101,Southwest,Economy,143.88
+2025-06-02,FL101,Southwest,Premium Economy,313.24
+2025-06-02,FL101,Southwest,Business,461.84
+2025-06-03,FL101,Delta,Economy,304.28
+2025-06-03,FL101,Delta,Premium Economy,225.78
+2025-06-03,FL101,Delta,Business,499.55
+2025-06-03,FL101,United,Economy,468.78
+2025-06-03,FL101,United,Premium Economy,303.41
+2025-06-03,FL101,United,Business,130.54
+2025-06-03,FL101,Southwest,Economy,228.34
+2025-06-03,FL101,Southwest,Premium Economy,421.25
+2025-06-03,FL101,Southwest,Business,242.29
+2025-06-04,FL101,Delta,Economy,246.2
+2025-06-04,FL101,Delta,Premium Economy,342.96
+2025-06-04,FL101,Delta,Business,414.49
+2025-06-04,FL101,United,Economy,113.3
+2025-06-04,FL101,United,Premium Economy,387.15
+2025-06-04,FL101,United,Business,278.27
+2025-06-04,FL101,Southwest,Economy,488.09
+2025-06-04,FL101,Southwest,Premium Economy,377.04
+2025-06-04,FL101,Southwest,Business,397.42
+2025-06-05,FL101,Delta,Economy,317.14
+2025-06-05,FL101,Delta,Premium Economy,233.4
+2025-06-05,FL101,Delta,Business,264.79
+2025-06-05,FL101,United,Economy,439.74
+2025-06-05,FL101,United,Premium Economy,307.31
+2025-06-05,FL101,United,Business,265.18
+2025-06-05,FL101,Southwest,Economy,259.68
+2025-06-05,FL101,Southwest,Premium Economy,423.75
+2025-06-05,FL101,Southwest,Business,459.68
+2025-06-06,FL101,Delta,Economy,463.94
+2025-06-06,FL101,Delta,Premium Economy,209.81
+2025-06-06,FL101,Delta,Business,305.78
+2025-06-06,FL101,United,Economy,470.05
+2025-06-06,FL101,United,Premium Economy,300.49
+2025-06-06,FL101,United,Business,254.51
+2025-06-06,FL101,Southwest,Economy,392.72
+2025-06-06,FL101,Southwest,Premium Economy,221.87
+2025-06-06,FL101,Southwest,Business,235.11
+2025-06-07,FL101,Delta,Economy,165.32
+2025-06-07,FL101,Delta,Premium Economy,450.93
+2025-06-07,FL101,Delta,Business,469.75
+2025-06-07,FL101,United,Economy,348.97
+2025-06-07,FL101,United,Premium Economy,341.67
+2025-06-07,FL101,United,Business,430.77
+2025-06-07,FL101,Southwest,Economy,119.66
+2025-06-07,FL101,Southwest,Premium Economy,223.64
+2025-06-07,FL101,Southwest,Business,172.46
+2025-06-08,FL101,Delta,Economy,175.91
+2025-06-08,FL101,Delta,Premium Economy,189.27
+2025-06-08,FL101,Delta,Business,325.22
+2025-06-08,FL101,United,Economy,92.19
+2025-06-08,FL101,United,Premium Economy,135.81
+2025-06-08,FL101,United,Business,301.1
+2025-06-08,FL101,Southwest,Economy,131.73
+2025-06-08,FL101,Southwest,Premium Economy,224.27
+2025-06-08,FL101,Southwest,Business,104.36
+2025-06-09,FL101,Delta,Economy,264.46
+2025-06-09,FL101,Delta,Premium Economy,272.49
+2025-06-09,FL101,Delta,Business,186.47
+2025-06-09,FL101,United,Economy,215.91
+2025-06-09,FL101,United,Premium Economy,243.52
+2025-06-09,FL101,United,Business,378.71
+2025-06-09,FL101,Southwest,Economy,429.24
+2025-06-09,FL101,Southwest,Premium Economy,323.33
+2025-06-09,FL101,Southwest,Business,211.84
+2025-06-10,FL101,Delta,Economy,129.85
+2025-06-10,FL101,Delta,Premium Economy,416.01
+2025-06-10,FL101,Delta,Business,129.64
+2025-06-10,FL101,United,Economy,334.71
+2025-06-10,FL101,United,Premium Economy,486.9
+2025-06-10,FL101,United,Business,248.61
+2025-06-10,FL101,Southwest,Economy,272.88
+2025-06-10,FL101,Southwest,Premium Economy,264.94
+2025-06-10,FL101,Southwest,Business,517.55
+2025-06-11,FL101,Delta,Economy,413.11
+2025-06-11,FL101,Delta,Premium Economy,195.83
+2025-06-11,FL101,Delta,Business,459.8
+2025-06-11,FL101,United,Economy,137.92
+2025-06-11,FL101,United,Premium Economy,149.02
+2025-06-11,FL101,United,Business,162.53
+2025-06-11,FL101,Southwest,Economy,201.02
+2025-06-11,FL101,Southwest,Premium Economy,318.47
+2025-06-11,FL101,Southwest,Business,454.64
+2025-06-12,FL101,Delta,Economy,161.16
+2025-06-12,FL101,Delta,Premium Economy,166.18
+2025-06-12,FL101,Delta,Business,373.83
+2025-06-12,FL101,United,Economy,194.41
+2025-06-12,FL101,United,Premium Economy,243.84
+2025-06-12,FL101,United,Business,285.86
+2025-06-12,FL101,Southwest,Economy,410.54
+2025-06-12,FL101,Southwest,Premium Economy,329.69
+2025-06-12,FL101,Southwest,Business,413.87
+2025-06-13,FL101,Delta,Economy,205.16
+2025-06-13,FL101,Delta,Premium Economy,433.91
+2025-06-13,FL101,Delta,Business,268.14
+2025-06-13,FL101,United,Economy,298.17
+2025-06-13,FL101,United,Premium Economy,215.19
+2025-06-13,FL101,United,Business,174.71
+2025-06-13,FL101,Southwest,Economy,327.51
+2025-06-13,FL101,Southwest,Premium Economy,471.89
+2025-06-13,FL101,Southwest,Business,192.16
+2025-06-14,FL101,Delta,Economy,456.67
+2025-06-14,FL101,Delta,Premium Economy,139.57
+2025-06-14,FL101,Delta,Business,164.6
+2025-06-14,FL101,United,Economy,105.75
+2025-06-14,FL101,United,Premium Economy,436.49
+2025-06-14,FL101,United,Business,270.85
+2025-06-14,FL101,Southwest,Economy,492.42
+2025-06-14,FL101,Southwest,Premium Economy,275.72
+2025-06-14,FL101,Southwest,Business,377.2
+2025-06-15,FL101,Delta,Economy,301.16
+2025-06-15,FL101,Delta,Premium Economy,291.91
+2025-06-15,FL101,Delta,Business,248.77
+2025-06-15,FL101,United,Economy,272.54
+2025-06-15,FL101,United,Premium Economy,309.0
+2025-06-15,FL101,United,Business,279.1
+2025-06-15,FL101,Southwest,Economy,103.99
+2025-06-15,FL101,Southwest,Premium Economy,491.32
+2025-06-15,FL101,Southwest,Business,103.47
+2025-06-16,FL101,Delta,Economy,192.78
+2025-06-16,FL101,Delta,Premium Economy,324.96
+2025-06-16,FL101,Delta,Business,517.06
+2025-06-16,FL101,United,Economy,494.49
+2025-06-16,FL101,United,Premium Economy,347.72
+2025-06-16,FL101,United,Business,193.23
+2025-06-16,FL101,Southwest,Economy,129.92
+2025-06-16,FL101,Southwest,Premium Economy,478.91
+2025-06-16,FL101,Southwest,Business,483.06
+2025-06-17,FL101,Delta,Economy,422.26
+2025-06-17,FL101,Delta,Premium Economy,498.06
+2025-06-17,FL101,Delta,Business,340.5
+2025-06-17,FL101,United,Economy,153.47
+2025-06-17,FL101,United,Premium Economy,134.11
+2025-06-17,FL101,United,Business,270.05
+2025-06-17,FL101,Southwest,Economy,160.52
+2025-06-17,FL101,Southwest,Premium Economy,233.05
+2025-06-17,FL101,Southwest,Business,363.22
+2025-06-18,FL101,Delta,Economy,346.56
+2025-06-18,FL101,Delta,Premium Economy,469.24
+2025-06-18,FL101,Delta,Business,176.82
+2025-06-18,FL101,United,Economy,479.02
+2025-06-18,FL101,United,Premium Economy,308.34
+2025-06-18,FL101,United,Business,125.74
+2025-06-18,FL101,Southwest,Economy,276.31
+2025-06-18,FL101,Southwest,Premium Economy,366.43
+2025-06-18,FL101,Southwest,Business,388.56
+2025-06-19,FL101,Delta,Economy,356.31
+2025-06-19,FL101,Delta,Premium Economy,499.44
+2025-06-19,FL101,Delta,Business,291.13
+2025-06-19,FL101,United,Economy,446.16
+2025-06-19,FL101,United,Premium Economy,245.74
+2025-06-19,FL101,United,Business,477.01
+2025-06-19,FL101,Southwest,Economy,299.64
+2025-06-19,FL101,Southwest,Premium Economy,433.44
+2025-06-19,FL101,Southwest,Business,352.79
+2025-06-20,FL101,Delta,Economy,266.72
+2025-06-20,FL101,Delta,Premium Economy,258.71
+2025-06-20,FL101,Delta,Business,330.97
+2025-06-20,FL101,United,Economy,298.25
+2025-06-20,FL101,United,Premium Economy,106.68
+2025-06-20,FL101,United,Business,281.3
+2025-06-20,FL101,Southwest,Economy,237.97
+2025-06-20,FL101,Southwest,Premium Economy,492.13
+2025-06-20,FL101,Southwest,Business,460.58
+2025-05-22,FL102,Delta,Economy,255.69
+2025-05-22,FL102,Delta,Premium Economy,246.25
+2025-05-22,FL102,Delta,Business,204.96
+2025-05-22,FL102,United,Economy,202.59
+2025-05-22,FL102,United,Premium Economy,378.48
+2025-05-22,FL102,United,Business,336.1
+2025-05-22,FL102,Southwest,Economy,365.02
+2025-05-22,FL102,Southwest,Premium Economy,165.68
+2025-05-22,FL102,Southwest,Business,287.94
+2025-05-23,FL102,Delta,Economy,426.27
+2025-05-23,FL102,Delta,Premium Economy,511.86
+2025-05-23,FL102,Delta,Business,428.88
+2025-05-23,FL102,United,Economy,293.9
+2025-05-23,FL102,United,Premium Economy,360.89
+2025-05-23,FL102,United,Business,496.07
+2025-05-23,FL102,Southwest,Economy,219.26
+2025-05-23,FL102,Southwest,Premium Economy,196.7
+2025-05-23,FL102,Southwest,Business,91.86
+2025-05-24,FL102,Delta,Economy,174.61
+2025-05-24,FL102,Delta,Premium Economy,103.21
+2025-05-24,FL102,Delta,Business,349.76
+2025-05-24,FL102,United,Economy,211.99
+2025-05-24,FL102,United,Premium Economy,275.31
+2025-05-24,FL102,United,Business,250.55
+2025-05-24,FL102,Southwest,Economy,332.35
+2025-05-24,FL102,Southwest,Premium Economy,249.93
+2025-05-24,FL102,Southwest,Business,164.82
+2025-05-25,FL102,Delta,Economy,193.89
+2025-05-25,FL102,Delta,Premium Economy,111.91
+2025-05-25,FL102,Delta,Business,231.73
+2025-05-25,FL102,United,Economy,282.77
+2025-05-25,FL102,United,Premium Economy,439.74
+2025-05-25,FL102,United,Business,366.3
+2025-05-25,FL102,Southwest,Economy,300.82
+2025-05-25,FL102,Southwest,Premium Economy,331.15
+2025-05-25,FL102,Southwest,Business,416.71
+2025-05-26,FL102,Delta,Economy,293.7
+2025-05-26,FL102,Delta,Premium Economy,452.85
+2025-05-26,FL102,Delta,Business,363.64
+2025-05-26,FL102,United,Economy,213.81
+2025-05-26,FL102,United,Premium Economy,406.05
+2025-05-26,FL102,United,Business,463.07
+2025-05-26,FL102,Southwest,Economy,366.25
+2025-05-26,FL102,Southwest,Premium Economy,295.49
+2025-05-26,FL102,Southwest,Business,124.01
+2025-05-27,FL102,Delta,Economy,237.82
+2025-05-27,FL102,Delta,Premium Economy,218.23
+2025-05-27,FL102,Delta,Business,493.89
+2025-05-27,FL102,United,Economy,325.5
+2025-05-27,FL102,United,Premium Economy,212.32
+2025-05-27,FL102,United,Business,443.0
+2025-05-27,FL102,Southwest,Economy,412.98
+2025-05-27,FL102,Southwest,Premium Economy,299.19
+2025-05-27,FL102,Southwest,Business,280.35
+2025-05-28,FL102,Delta,Economy,385.2
+2025-05-28,FL102,Delta,Premium Economy,276.75
+2025-05-28,FL102,Delta,Business,447.3
+2025-05-28,FL102,United,Economy,286.25
+2025-05-28,FL102,United,Premium Economy,142.43
+2025-05-28,FL102,United,Business,374.5
+2025-05-28,FL102,Southwest,Economy,220.06
+2025-05-28,FL102,Southwest,Premium Economy,293.38
+2025-05-28,FL102,Southwest,Business,436.8
+2025-05-29,FL102,Delta,Economy,236.42
+2025-05-29,FL102,Delta,Premium Economy,420.87
+2025-05-29,FL102,Delta,Business,314.88
+2025-05-29,FL102,United,Economy,94.87
+2025-05-29,FL102,United,Premium Economy,282.24
+2025-05-29,FL102,United,Business,400.99
+2025-05-29,FL102,Southwest,Economy,444.48
+2025-05-29,FL102,Southwest,Premium Economy,120.87
+2025-05-29,FL102,Southwest,Business,259.54
+2025-05-30,FL102,Delta,Economy,160.77
+2025-05-30,FL102,Delta,Premium Economy,243.62
+2025-05-30,FL102,Delta,Business,275.17
+2025-05-30,FL102,United,Economy,334.3
+2025-05-30,FL102,United,Premium Economy,326.08
+2025-05-30,FL102,United,Business,214.28
+2025-05-30,FL102,Southwest,Economy,452.09
+2025-05-30,FL102,Southwest,Premium Economy,473.76
+2025-05-30,FL102,Southwest,Business,302.92
+2025-05-31,FL102,Delta,Economy,186.59
+2025-05-31,FL102,Delta,Premium Economy,117.72
+2025-05-31,FL102,Delta,Business,440.52
+2025-05-31,FL102,United,Economy,405.58
+2025-05-31,FL102,United,Premium Economy,216.79
+2025-05-31,FL102,United,Business,106.0
+2025-05-31,FL102,Southwest,Economy,106.52
+2025-05-31,FL102,Southwest,Premium Economy,164.26
+2025-05-31,FL102,Southwest,Business,403.3
+2025-06-01,FL102,Delta,Economy,402.29
+2025-06-01,FL102,Delta,Premium Economy,293.76
+2025-06-01,FL102,Delta,Business,334.53
+2025-06-01,FL102,United,Economy,302.63
+2025-06-01,FL102,United,Premium Economy,245.3
+2025-06-01,FL102,United,Business,436.97
+2025-06-01,FL102,Southwest,Economy,443.18
+2025-06-01,FL102,Southwest,Premium Economy,303.57
+2025-06-01,FL102,Southwest,Business,199.64
+2025-06-02,FL102,Delta,Economy,296.55
+2025-06-02,FL102,Delta,Premium Economy,507.1
+2025-06-02,FL102,Delta,Business,126.45
+2025-06-02,FL102,United,Economy,225.92
+2025-06-02,FL102,United,Premium Economy,114.56
+2025-06-02,FL102,United,Business,509.4
+2025-06-02,FL102,Southwest,Economy,367.45
+2025-06-02,FL102,Southwest,Premium Economy,514.51
+2025-06-02,FL102,Southwest,Business,164.46
+2025-06-03,FL102,Delta,Economy,194.31
+2025-06-03,FL102,Delta,Premium Economy,241.53
+2025-06-03,FL102,Delta,Business,243.38
+2025-06-03,FL102,United,Economy,95.46
+2025-06-03,FL102,United,Premium Economy,312.84
+2025-06-03,FL102,United,Business,451.38
+2025-06-03,FL102,Southwest,Economy,97.07
+2025-06-03,FL102,Southwest,Premium Economy,188.29
+2025-06-03,FL102,Southwest,Business,112.47
+2025-06-04,FL102,Delta,Economy,220.02
+2025-06-04,FL102,Delta,Premium Economy,328.88
+2025-06-04,FL102,Delta,Business,382.25
+2025-06-04,FL102,United,Economy,437.27
+2025-06-04,FL102,United,Premium Economy,255.98
+2025-06-04,FL102,United,Business,193.41
+2025-06-04,FL102,Southwest,Economy,106.09
+2025-06-04,FL102,Southwest,Premium Economy,198.32
+2025-06-04,FL102,Southwest,Business,178.29
+2025-06-05,FL102,Delta,Economy,354.29
+2025-06-05,FL102,Delta,Premium Economy,98.25
+2025-06-05,FL102,Delta,Business,124.77
+2025-06-05,FL102,United,Economy,415.52
+2025-06-05,FL102,United,Premium Economy,158.03
+2025-06-05,FL102,United,Business,503.6
+2025-06-05,FL102,Southwest,Economy,345.88
+2025-06-05,FL102,Southwest,Premium Economy,327.78
+2025-06-05,FL102,Southwest,Business,232.44
+2025-06-06,FL102,Delta,Economy,139.17
+2025-06-06,FL102,Delta,Premium Economy,256.83
+2025-06-06,FL102,Delta,Business,288.62
+2025-06-06,FL102,United,Economy,132.39
+2025-06-06,FL102,United,Premium Economy,103.04
+2025-06-06,FL102,United,Business,424.18
+2025-06-06,FL102,Southwest,Economy,133.39
+2025-06-06,FL102,Southwest,Premium Economy,185.22
+2025-06-06,FL102,Southwest,Business,322.76
+2025-06-07,FL102,Delta,Economy,101.19
+2025-06-07,FL102,Delta,Premium Economy,133.6
+2025-06-07,FL102,Delta,Business,179.27
+2025-06-07,FL102,United,Economy,152.01
+2025-06-07,FL102,United,Premium Economy,277.62
+2025-06-07,FL102,United,Business,488.95
+2025-06-07,FL102,Southwest,Economy,490.1
+2025-06-07,FL102,Southwest,Premium Economy,174.45
+2025-06-07,FL102,Southwest,Business,500.99
+2025-06-08,FL102,Delta,Economy,190.83
+2025-06-08,FL102,Delta,Premium Economy,518.32
+2025-06-08,FL102,Delta,Business,139.03
+2025-06-08,FL102,United,Economy,287.6
+2025-06-08,FL102,United,Premium Economy,425.1
+2025-06-08,FL102,United,Business,468.59
+2025-06-08,FL102,Southwest,Economy,246.1
+2025-06-08,FL102,Southwest,Premium Economy,360.41
+2025-06-08,FL102,Southwest,Business,133.21
+2025-06-09,FL102,Delta,Economy,371.7
+2025-06-09,FL102,Delta,Premium Economy,103.8
+2025-06-09,FL102,Delta,Business,336.27
+2025-06-09,FL102,United,Economy,101.83
+2025-06-09,FL102,United,Premium Economy,305.17
+2025-06-09,FL102,United,Business,234.26
+2025-06-09,FL102,Southwest,Economy,163.54
+2025-06-09,FL102,Southwest,Premium Economy,290.59
+2025-06-09,FL102,Southwest,Business,102.25
+2025-06-10,FL102,Delta,Economy,267.13
+2025-06-10,FL102,Delta,Premium Economy,114.16
+2025-06-10,FL102,Delta,Business,365.6
+2025-06-10,FL102,United,Economy,393.1
+2025-06-10,FL102,United,Premium Economy,325.07
+2025-06-10,FL102,United,Business,337.32
+2025-06-10,FL102,Southwest,Economy,254.4
+2025-06-10,FL102,Southwest,Premium Economy,312.82
+2025-06-10,FL102,Southwest,Business,420.72
+2025-06-11,FL102,Delta,Economy,396.5
+2025-06-11,FL102,Delta,Premium Economy,311.94
+2025-06-11,FL102,Delta,Business,145.47
+2025-06-11,FL102,United,Economy,518.19
+2025-06-11,FL102,United,Premium Economy,164.77
+2025-06-11,FL102,United,Business,354.29
+2025-06-11,FL102,Southwest,Economy,503.17
+2025-06-11,FL102,Southwest,Premium Economy,389.89
+2025-06-11,FL102,Southwest,Business,430.08
+2025-06-12,FL102,Delta,Economy,264.21
+2025-06-12,FL102,Delta,Premium Economy,368.96
+2025-06-12,FL102,Delta,Business,402.58
+2025-06-12,FL102,United,Economy,488.83
+2025-06-12,FL102,United,Premium Economy,383.54
+2025-06-12,FL102,United,Business,139.59
+2025-06-12,FL102,Southwest,Economy,183.5
+2025-06-12,FL102,Southwest,Premium Economy,475.93
+2025-06-12,FL102,Southwest,Business,416.15
+2025-06-13,FL102,Delta,Economy,256.07
+2025-06-13,FL102,Delta,Premium Economy,482.08
+2025-06-13,FL102,Delta,Business,422.7
+2025-06-13,FL102,United,Economy,147.72
+2025-06-13,FL102,United,Premium Economy,293.67
+2025-06-13,FL102,United,Business,177.11
+2025-06-13,FL102,Southwest,Economy,450.2
+2025-06-13,FL102,Southwest,Premium Economy,191.85
+2025-06-13,FL102,Southwest,Business,448.28
+2025-06-14,FL102,Delta,Economy,387.41
+2025-06-14,FL102,Delta,Premium Economy,334.68
+2025-06-14,FL102,Delta,Business,102.75
+2025-06-14,FL102,United,Economy,275.12
+2025-06-14,FL102,United,Premium Economy,214.86
+2025-06-14,FL102,United,Business,233.35
+2025-06-14,FL102,Southwest,Economy,483.34
+2025-06-14,FL102,Southwest,Premium Economy,108.1
+2025-06-14,FL102,Southwest,Business,217.68
+2025-06-15,FL102,Delta,Economy,275.81
+2025-06-15,FL102,Delta,Premium Economy,162.51
+2025-06-15,FL102,Delta,Business,478.18
+2025-06-15,FL102,United,Economy,169.12
+2025-06-15,FL102,United,Premium Economy,304.19
+2025-06-15,FL102,United,Business,131.39
+2025-06-15,FL102,Southwest,Economy,282.98
+2025-06-15,FL102,Southwest,Premium Economy,274.77
+2025-06-15,FL102,Southwest,Business,303.67
+2025-06-16,FL102,Delta,Economy,318.66
+2025-06-16,FL102,Delta,Premium Economy,148.86
+2025-06-16,FL102,Delta,Business,142.81
+2025-06-16,FL102,United,Economy,195.02
+2025-06-16,FL102,United,Premium Economy,107.82
+2025-06-16,FL102,United,Business,280.71
+2025-06-16,FL102,Southwest,Economy,262.25
+2025-06-16,FL102,Southwest,Premium Economy,91.37
+2025-06-16,FL102,Southwest,Business,515.43
+2025-06-17,FL102,Delta,Economy,329.46
+2025-06-17,FL102,Delta,Premium Economy,128.58
+2025-06-17,FL102,Delta,Business,388.12
+2025-06-17,FL102,United,Economy,327.47
+2025-06-17,FL102,United,Premium Economy,195.82
+2025-06-17,FL102,United,Business,132.45
+2025-06-17,FL102,Southwest,Economy,307.78
+2025-06-17,FL102,Southwest,Premium Economy,148.48
+2025-06-17,FL102,Southwest,Business,489.76
+2025-06-18,FL102,Delta,Economy,112.8
+2025-06-18,FL102,Delta,Premium Economy,266.74
+2025-06-18,FL102,Delta,Business,117.72
+2025-06-18,FL102,United,Economy,435.45
+2025-06-18,FL102,United,Premium Economy,383.12
+2025-06-18,FL102,United,Business,457.16
+2025-06-18,FL102,Southwest,Economy,229.73
+2025-06-18,FL102,Southwest,Premium Economy,288.57
+2025-06-18,FL102,Southwest,Business,147.58
+2025-06-19,FL102,Delta,Economy,258.92
+2025-06-19,FL102,Delta,Premium Economy,426.1
+2025-06-19,FL102,Delta,Business,449.02
+2025-06-19,FL102,United,Economy,434.51
+2025-06-19,FL102,United,Premium Economy,220.04
+2025-06-19,FL102,United,Business,412.4
+2025-06-19,FL102,Southwest,Economy,472.82
+2025-06-19,FL102,Southwest,Premium Economy,262.0
+2025-06-19,FL102,Southwest,Business,342.87
+2025-06-20,FL102,Delta,Economy,323.71
+2025-06-20,FL102,Delta,Premium Economy,474.3
+2025-06-20,FL102,Delta,Business,445.24
+2025-06-20,FL102,United,Economy,211.24
+2025-06-20,FL102,United,Premium Economy,444.53
+2025-06-20,FL102,United,Business,211.96
+2025-06-20,FL102,Southwest,Economy,282.82
+2025-06-20,FL102,Southwest,Premium Economy,439.07
+2025-06-20,FL102,Southwest,Business,273.67
+2025-05-22,FL103,Delta,Economy,464.62
+2025-05-22,FL103,Delta,Premium Economy,95.51
+2025-05-22,FL103,Delta,Business,343.78
+2025-05-22,FL103,United,Economy,319.36
+2025-05-22,FL103,United,Premium Economy,97.36
+2025-05-22,FL103,United,Business,367.52
+2025-05-22,FL103,Southwest,Economy,479.72
+2025-05-22,FL103,Southwest,Premium Economy,225.82
+2025-05-22,FL103,Southwest,Business,244.17
+2025-05-23,FL103,Delta,Economy,218.11
+2025-05-23,FL103,Delta,Premium Economy,194.96
+2025-05-23,FL103,Delta,Business,470.4
+2025-05-23,FL103,United,Economy,487.03
+2025-05-23,FL103,United,Premium Economy,401.03
+2025-05-23,FL103,United,Business,132.91
+2025-05-23,FL103,Southwest,Economy,112.39
+2025-05-23,FL103,Southwest,Premium Economy,176.31
+2025-05-23,FL103,Southwest,Business,146.29
+2025-05-24,FL103,Delta,Economy,143.1
+2025-05-24,FL103,Delta,Premium Economy,503.15
+2025-05-24,FL103,Delta,Business,365.99
+2025-05-24,FL103,United,Economy,229.71
+2025-05-24,FL103,United,Premium Economy,494.37
+2025-05-24,FL103,United,Business,304.96
+2025-05-24,FL103,Southwest,Economy,436.95
+2025-05-24,FL103,Southwest,Premium Economy,135.74
+2025-05-24,FL103,Southwest,Business,510.15
+2025-05-25,FL103,Delta,Economy,144.32
+2025-05-25,FL103,Delta,Premium Economy,427.08
+2025-05-25,FL103,Delta,Business,165.47
+2025-05-25,FL103,United,Economy,507.54
+2025-05-25,FL103,United,Premium Economy,398.4
+2025-05-25,FL103,United,Business,143.44
+2025-05-25,FL103,Southwest,Economy,169.93
+2025-05-25,FL103,Southwest,Premium Economy,182.78
+2025-05-25,FL103,Southwest,Business,312.21
+2025-05-26,FL103,Delta,Economy,216.04
+2025-05-26,FL103,Delta,Premium Economy,390.04
+2025-05-26,FL103,Delta,Business,448.84
+2025-05-26,FL103,United,Economy,145.98
+2025-05-26,FL103,United,Premium Economy,448.23
+2025-05-26,FL103,United,Business,385.23
+2025-05-26,FL103,Southwest,Economy,354.89
+2025-05-26,FL103,Southwest,Premium Economy,156.35
+2025-05-26,FL103,Southwest,Business,444.28
+2025-05-27,FL103,Delta,Economy,237.88
+2025-05-27,FL103,Delta,Premium Economy,219.74
+2025-05-27,FL103,Delta,Business,285.47
+2025-05-27,FL103,United,Economy,344.32
+2025-05-27,FL103,United,Premium Economy,341.53
+2025-05-27,FL103,United,Business,361.07
+2025-05-27,FL103,Southwest,Economy,189.69
+2025-05-27,FL103,Southwest,Premium Economy,273.91
+2025-05-27,FL103,Southwest,Business,139.15
+2025-05-28,FL103,Delta,Economy,340.55
+2025-05-28,FL103,Delta,Premium Economy,475.14
+2025-05-28,FL103,Delta,Business,207.95
+2025-05-28,FL103,United,Economy,231.7
+2025-05-28,FL103,United,Premium Economy,92.12
+2025-05-28,FL103,United,Business,131.0
+2025-05-28,FL103,Southwest,Economy,305.72
+2025-05-28,FL103,Southwest,Premium Economy,340.81
+2025-05-28,FL103,Southwest,Business,507.87
+2025-05-29,FL103,Delta,Economy,126.45
+2025-05-29,FL103,Delta,Premium Economy,173.64
+2025-05-29,FL103,Delta,Business,135.2
+2025-05-29,FL103,United,Economy,486.26
+2025-05-29,FL103,United,Premium Economy,513.4
+2025-05-29,FL103,United,Business,424.66
+2025-05-29,FL103,Southwest,Economy,135.83
+2025-05-29,FL103,Southwest,Premium Economy,322.23
+2025-05-29,FL103,Southwest,Business,314.28
+2025-05-30,FL103,Delta,Economy,265.54
+2025-05-30,FL103,Delta,Premium Economy,129.27
+2025-05-30,FL103,Delta,Business,367.86
+2025-05-30,FL103,United,Economy,191.55
+2025-05-30,FL103,United,Premium Economy,250.19
+2025-05-30,FL103,United,Business,212.95
+2025-05-30,FL103,Southwest,Economy,385.36
+2025-05-30,FL103,Southwest,Premium Economy,153.92
+2025-05-30,FL103,Southwest,Business,125.83
+2025-05-31,FL103,Delta,Economy,327.7
+2025-05-31,FL103,Delta,Premium Economy,151.58
+2025-05-31,FL103,Delta,Business,200.01
+2025-05-31,FL103,United,Economy,257.41
+2025-05-31,FL103,United,Premium Economy,201.63
+2025-05-31,FL103,United,Business,446.25
+2025-05-31,FL103,Southwest,Economy,322.22
+2025-05-31,FL103,Southwest,Premium Economy,213.13
+2025-05-31,FL103,Southwest,Business,355.04
+2025-06-01,FL103,Delta,Economy,125.48
+2025-06-01,FL103,Delta,Premium Economy,185.46
+2025-06-01,FL103,Delta,Business,322.78
+2025-06-01,FL103,United,Economy,271.35
+2025-06-01,FL103,United,Premium Economy,250.95
+2025-06-01,FL103,United,Business,240.98
+2025-06-01,FL103,Southwest,Economy,219.06
+2025-06-01,FL103,Southwest,Premium Economy,190.19
+2025-06-01,FL103,Southwest,Business,411.42
+2025-06-02,FL103,Delta,Economy,195.8
+2025-06-02,FL103,Delta,Premium Economy,375.21
+2025-06-02,FL103,Delta,Business,469.67
+2025-06-02,FL103,United,Economy,348.43
+2025-06-02,FL103,United,Premium Economy,153.44
+2025-06-02,FL103,United,Business,309.17
+2025-06-02,FL103,Southwest,Economy,459.73
+2025-06-02,FL103,Southwest,Premium Economy,293.84
+2025-06-02,FL103,Southwest,Business,486.62
+2025-06-03,FL103,Delta,Economy,440.46
+2025-06-03,FL103,Delta,Premium Economy,401.31
+2025-06-03,FL103,Delta,Business,267.46
+2025-06-03,FL103,United,Economy,113.42
+2025-06-03,FL103,United,Premium Economy,159.78
+2025-06-03,FL103,United,Business,389.85
+2025-06-03,FL103,Southwest,Economy,315.67
+2025-06-03,FL103,Southwest,Premium Economy,425.64
+2025-06-03,FL103,Southwest,Business,482.25
+2025-06-04,FL103,Delta,Economy,289.39
+2025-06-04,FL103,Delta,Premium Economy,127.55
+2025-06-04,FL103,Delta,Business,277.84
+2025-06-04,FL103,United,Economy,308.6
+2025-06-04,FL103,United,Premium Economy,194.96
+2025-06-04,FL103,United,Business,469.54
+2025-06-04,FL103,Southwest,Economy,330.33
+2025-06-04,FL103,Southwest,Premium Economy,310.6
+2025-06-04,FL103,Southwest,Business,452.8
+2025-06-05,FL103,Delta,Economy,512.15
+2025-06-05,FL103,Delta,Premium Economy,175.07
+2025-06-05,FL103,Delta,Business,199.86
+2025-06-05,FL103,United,Economy,329.76
+2025-06-05,FL103,United,Premium Economy,289.12
+2025-06-05,FL103,United,Business,343.07
+2025-06-05,FL103,Southwest,Economy,238.84
+2025-06-05,FL103,Southwest,Premium Economy,378.01
+2025-06-05,FL103,Southwest,Business,362.91
+2025-06-06,FL103,Delta,Economy,109.92
+2025-06-06,FL103,Delta,Premium Economy,91.25
+2025-06-06,FL103,Delta,Business,169.29
+2025-06-06,FL103,United,Economy,339.73
+2025-06-06,FL103,United,Premium Economy,122.57
+2025-06-06,FL103,United,Business,283.97
+2025-06-06,FL103,Southwest,Economy,439.25
+2025-06-06,FL103,Southwest,Premium Economy,476.92
+2025-06-06,FL103,Southwest,Business,289.14
+2025-06-07,FL103,Delta,Economy,488.47
+2025-06-07,FL103,Delta,Premium Economy,461.34
+2025-06-07,FL103,Delta,Business,473.59
+2025-06-07,FL103,United,Economy,349.08
+2025-06-07,FL103,United,Premium Economy,480.45
+2025-06-07,FL103,United,Business,197.82
+2025-06-07,FL103,Southwest,Economy,442.3
+2025-06-07,FL103,Southwest,Premium Economy,290.27
+2025-06-07,FL103,Southwest,Business,136.63
+2025-06-08,FL103,Delta,Economy,152.14
+2025-06-08,FL103,Delta,Premium Economy,451.31
+2025-06-08,FL103,Delta,Business,438.23
+2025-06-08,FL103,United,Economy,195.77
+2025-06-08,FL103,United,Premium Economy,235.83
+2025-06-08,FL103,United,Business,367.71
+2025-06-08,FL103,Southwest,Economy,253.0
+2025-06-08,FL103,Southwest,Premium Economy,354.22
+2025-06-08,FL103,Southwest,Business,202.45
+2025-06-09,FL103,Delta,Economy,448.51
+2025-06-09,FL103,Delta,Premium Economy,158.94
+2025-06-09,FL103,Delta,Business,431.83
+2025-06-09,FL103,United,Economy,402.14
+2025-06-09,FL103,United,Premium Economy,442.22
+2025-06-09,FL103,United,Business,90.93
+2025-06-09,FL103,Southwest,Economy,473.57
+2025-06-09,FL103,Southwest,Premium Economy,493.18
+2025-06-09,FL103,Southwest,Business,248.77
+2025-06-10,FL103,Delta,Economy,206.36
+2025-06-10,FL103,Delta,Premium Economy,518.97
+2025-06-10,FL103,Delta,Business,358.24
+2025-06-10,FL103,United,Economy,326.24
+2025-06-10,FL103,United,Premium Economy,300.56
+2025-06-10,FL103,United,Business,187.78
+2025-06-10,FL103,Southwest,Economy,467.33
+2025-06-10,FL103,Southwest,Premium Economy,446.57
+2025-06-10,FL103,Southwest,Business,318.29
+2025-06-11,FL103,Delta,Economy,393.88
+2025-06-11,FL103,Delta,Premium Economy,140.39
+2025-06-11,FL103,Delta,Business,382.77
+2025-06-11,FL103,United,Economy,424.15
+2025-06-11,FL103,United,Premium Economy,127.3
+2025-06-11,FL103,United,Business,326.1
+2025-06-11,FL103,Southwest,Economy,423.49
+2025-06-11,FL103,Southwest,Premium Economy,499.87
+2025-06-11,FL103,Southwest,Business,117.48
+2025-06-12,FL103,Delta,Economy,491.3
+2025-06-12,FL103,Delta,Premium Economy,325.22
+2025-06-12,FL103,Delta,Business,243.95
+2025-06-12,FL103,United,Economy,105.39
+2025-06-12,FL103,United,Premium Economy,462.59
+2025-06-12,FL103,United,Business,259.1
+2025-06-12,FL103,Southwest,Economy,169.89
+2025-06-12,FL103,Southwest,Premium Economy,362.05
+2025-06-12,FL103,Southwest,Business,451.43
+2025-06-13,FL103,Delta,Economy,314.16
+2025-06-13,FL103,Delta,Premium Economy,403.04
+2025-06-13,FL103,Delta,Business,260.53
+2025-06-13,FL103,United,Economy,244.09
+2025-06-13,FL103,United,Premium Economy,317.41
+2025-06-13,FL103,United,Business,92.24
+2025-06-13,FL103,Southwest,Economy,507.95
+2025-06-13,FL103,Southwest,Premium Economy,97.97
+2025-06-13,FL103,Southwest,Business,139.92
+2025-06-14,FL103,Delta,Economy,391.34
+2025-06-14,FL103,Delta,Premium Economy,159.94
+2025-06-14,FL103,Delta,Business,301.85
+2025-06-14,FL103,United,Economy,398.5
+2025-06-14,FL103,United,Premium Economy,101.15
+2025-06-14,FL103,United,Business,400.25
+2025-06-14,FL103,Southwest,Economy,172.04
+2025-06-14,FL103,Southwest,Premium Economy,403.95
+2025-06-14,FL103,Southwest,Business,99.78
+2025-06-15,FL103,Delta,Economy,116.37
+2025-06-15,FL103,Delta,Premium Economy,235.14
+2025-06-15,FL103,Delta,Business,468.06
+2025-06-15,FL103,United,Economy,303.22
+2025-06-15,FL103,United,Premium Economy,267.3
+2025-06-15,FL103,United,Business,443.45
+2025-06-15,FL103,Southwest,Economy,126.77
+2025-06-15,FL103,Southwest,Premium Economy,517.75
+2025-06-15,FL103,Southwest,Business,220.01
+2025-06-16,FL103,Delta,Economy,314.09
+2025-06-16,FL103,Delta,Premium Economy,114.75
+2025-06-16,FL103,Delta,Business,508.45
+2025-06-16,FL103,United,Economy,504.05
+2025-06-16,FL103,United,Premium Economy,410.15
+2025-06-16,FL103,United,Business,306.38
+2025-06-16,FL103,Southwest,Economy,463.45
+2025-06-16,FL103,Southwest,Premium Economy,299.16
+2025-06-16,FL103,Southwest,Business,373.66
+2025-06-17,FL103,Delta,Economy,333.12
+2025-06-17,FL103,Delta,Premium Economy,295.25
+2025-06-17,FL103,Delta,Business,400.51
+2025-06-17,FL103,United,Economy,500.41
+2025-06-17,FL103,United,Premium Economy,369.16
+2025-06-17,FL103,United,Business,376.92
+2025-06-17,FL103,Southwest,Economy,486.91
+2025-06-17,FL103,Southwest,Premium Economy,497.57
+2025-06-17,FL103,Southwest,Business,186.52
+2025-06-18,FL103,Delta,Economy,333.22
+2025-06-18,FL103,Delta,Premium Economy,251.96
+2025-06-18,FL103,Delta,Business,477.15
+2025-06-18,FL103,United,Economy,309.29
+2025-06-18,FL103,United,Premium Economy,106.81
+2025-06-18,FL103,United,Business,380.54
+2025-06-18,FL103,Southwest,Economy,156.32
+2025-06-18,FL103,Southwest,Premium Economy,379.81
+2025-06-18,FL103,Southwest,Business,163.1
+2025-06-19,FL103,Delta,Economy,209.15
+2025-06-19,FL103,Delta,Premium Economy,192.56
+2025-06-19,FL103,Delta,Business,117.68
+2025-06-19,FL103,United,Economy,363.57
+2025-06-19,FL103,United,Premium Economy,127.49
+2025-06-19,FL103,United,Business,427.17
+2025-06-19,FL103,Southwest,Economy,254.25
+2025-06-19,FL103,Southwest,Premium Economy,254.41
+2025-06-19,FL103,Southwest,Business,421.24
+2025-06-20,FL103,Delta,Economy,155.31
+2025-06-20,FL103,Delta,Premium Economy,204.15
+2025-06-20,FL103,Delta,Business,290.5
+2025-06-20,FL103,United,Economy,125.44
+2025-06-20,FL103,United,Premium Economy,228.38
+2025-06-20,FL103,United,Business,241.89
+2025-06-20,FL103,Southwest,Economy,517.34
+2025-06-20,FL103,Southwest,Premium Economy,303.24
+2025-06-20,FL103,Southwest,Business,206.77
+2025-05-22,FL104,Delta,Economy,224.76
+2025-05-22,FL104,Delta,Premium Economy,403.26
+2025-05-22,FL104,Delta,Business,205.72
+2025-05-22,FL104,United,Economy,191.9
+2025-05-22,FL104,United,Premium Economy,311.96
+2025-05-22,FL104,United,Business,369.18
+2025-05-22,FL104,Southwest,Economy,334.61
+2025-05-22,FL104,Southwest,Premium Economy,194.59
+2025-05-22,FL104,Southwest,Business,313.77
+2025-05-23,FL104,Delta,Economy,335.71
+2025-05-23,FL104,Delta,Premium Economy,333.07
+2025-05-23,FL104,Delta,Business,141.0
+2025-05-23,FL104,United,Economy,515.15
+2025-05-23,FL104,United,Premium Economy,102.91
+2025-05-23,FL104,United,Business,303.45
+2025-05-23,FL104,Southwest,Economy,475.07
+2025-05-23,FL104,Southwest,Premium Economy,97.15
+2025-05-23,FL104,Southwest,Business,511.14
+2025-05-24,FL104,Delta,Economy,396.56
+2025-05-24,FL104,Delta,Premium Economy,497.54
+2025-05-24,FL104,Delta,Business,177.13
+2025-05-24,FL104,United,Economy,135.93
+2025-05-24,FL104,United,Premium Economy,344.99
+2025-05-24,FL104,United,Business,293.12
+2025-05-24,FL104,Southwest,Economy,272.65
+2025-05-24,FL104,Southwest,Premium Economy,236.84
+2025-05-24,FL104,Southwest,Business,184.21
+2025-05-25,FL104,Delta,Economy,400.86
+2025-05-25,FL104,Delta,Premium Economy,441.84
+2025-05-25,FL104,Delta,Business,235.75
+2025-05-25,FL104,United,Economy,284.4
+2025-05-25,FL104,United,Premium Economy,334.84
+2025-05-25,FL104,United,Business,487.74
+2025-05-25,FL104,Southwest,Economy,122.6
+2025-05-25,FL104,Southwest,Premium Economy,509.18
+2025-05-25,FL104,Southwest,Business,270.72
+2025-05-26,FL104,Delta,Economy,387.3
+2025-05-26,FL104,Delta,Premium Economy,229.54
+2025-05-26,FL104,Delta,Business,241.08
+2025-05-26,FL104,United,Economy,186.71
+2025-05-26,FL104,United,Premium Economy,109.26
+2025-05-26,FL104,United,Business,183.22
+2025-05-26,FL104,Southwest,Economy,236.94
+2025-05-26,FL104,Southwest,Premium Economy,110.95
+2025-05-26,FL104,Southwest,Business,122.74
+2025-05-27,FL104,Delta,Economy,468.85
+2025-05-27,FL104,Delta,Premium Economy,321.91
+2025-05-27,FL104,Delta,Business,300.63
+2025-05-27,FL104,United,Economy,188.06
+2025-05-27,FL104,United,Premium Economy,406.19
+2025-05-27,FL104,United,Business,426.04
+2025-05-27,FL104,Southwest,Economy,413.43
+2025-05-27,FL104,Southwest,Premium Economy,193.08
+2025-05-27,FL104,Southwest,Business,374.74
+2025-05-28,FL104,Delta,Economy,124.01
+2025-05-28,FL104,Delta,Premium Economy,184.91
+2025-05-28,FL104,Delta,Business,238.39
+2025-05-28,FL104,United,Economy,509.22
+2025-05-28,FL104,United,Premium Economy,249.37
+2025-05-28,FL104,United,Business,494.5
+2025-05-28,FL104,Southwest,Economy,413.4
+2025-05-28,FL104,Southwest,Premium Economy,173.76
+2025-05-28,FL104,Southwest,Business,271.51
+2025-05-29,FL104,Delta,Economy,375.62
+2025-05-29,FL104,Delta,Premium Economy,217.12
+2025-05-29,FL104,Delta,Business,307.73
+2025-05-29,FL104,United,Economy,122.67
+2025-05-29,FL104,United,Premium Economy,351.39
+2025-05-29,FL104,United,Business,482.33
+2025-05-29,FL104,Southwest,Economy,318.65
+2025-05-29,FL104,Southwest,Premium Economy,107.07
+2025-05-29,FL104,Southwest,Business,406.96
+2025-05-30,FL104,Delta,Economy,127.73
+2025-05-30,FL104,Delta,Premium Economy,218.13
+2025-05-30,FL104,Delta,Business,102.06
+2025-05-30,FL104,United,Economy,196.8
+2025-05-30,FL104,United,Premium Economy,258.81
+2025-05-30,FL104,United,Business,251.37
+2025-05-30,FL104,Southwest,Economy,442.18
+2025-05-30,FL104,Southwest,Premium Economy,345.46
+2025-05-30,FL104,Southwest,Business,453.62
+2025-05-31,FL104,Delta,Economy,323.58
+2025-05-31,FL104,Delta,Premium Economy,422.27
+2025-05-31,FL104,Delta,Business,178.78
+2025-05-31,FL104,United,Economy,434.95
+2025-05-31,FL104,United,Premium Economy,195.52
+2025-05-31,FL104,United,Business,259.31
+2025-05-31,FL104,Southwest,Economy,300.68
+2025-05-31,FL104,Southwest,Premium Economy,473.42
+2025-05-31,FL104,Southwest,Business,145.83
+2025-06-01,FL104,Delta,Economy,322.95
+2025-06-01,FL104,Delta,Premium Economy,401.98
+2025-06-01,FL104,Delta,Business,332.09
+2025-06-01,FL104,United,Economy,492.24
+2025-06-01,FL104,United,Premium Economy,154.69
+2025-06-01,FL104,United,Business,285.89
+2025-06-01,FL104,Southwest,Economy,399.37
+2025-06-01,FL104,Southwest,Premium Economy,203.68
+2025-06-01,FL104,Southwest,Business,398.59
+2025-06-02,FL104,Delta,Economy,310.98
+2025-06-02,FL104,Delta,Premium Economy,261.75
+2025-06-02,FL104,Delta,Business,285.67
+2025-06-02,FL104,United,Economy,356.21
+2025-06-02,FL104,United,Premium Economy,303.13
+2025-06-02,FL104,United,Business,350.75
+2025-06-02,FL104,Southwest,Economy,308.89
+2025-06-02,FL104,Southwest,Premium Economy,516.65
+2025-06-02,FL104,Southwest,Business,389.53
+2025-06-03,FL104,Delta,Economy,473.29
+2025-06-03,FL104,Delta,Premium Economy,105.01
+2025-06-03,FL104,Delta,Business,149.01
+2025-06-03,FL104,United,Economy,227.26
+2025-06-03,FL104,United,Premium Economy,152.37
+2025-06-03,FL104,United,Business,163.73
+2025-06-03,FL104,Southwest,Economy,263.77
+2025-06-03,FL104,Southwest,Premium Economy,436.59
+2025-06-03,FL104,Southwest,Business,267.85
+2025-06-04,FL104,Delta,Economy,107.49
+2025-06-04,FL104,Delta,Premium Economy,461.91
+2025-06-04,FL104,Delta,Business,210.5
+2025-06-04,FL104,United,Economy,365.36
+2025-06-04,FL104,United,Premium Economy,422.68
+2025-06-04,FL104,United,Business,360.7
+2025-06-04,FL104,Southwest,Economy,370.73
+2025-06-04,FL104,Southwest,Premium Economy,472.99
+2025-06-04,FL104,Southwest,Business,100.32
+2025-06-05,FL104,Delta,Economy,271.25
+2025-06-05,FL104,Delta,Premium Economy,281.64
+2025-06-05,FL104,Delta,Business,458.6
+2025-06-05,FL104,United,Economy,235.22
+2025-06-05,FL104,United,Premium Economy,472.9
+2025-06-05,FL104,United,Business,385.82
+2025-06-05,FL104,Southwest,Economy,417.98
+2025-06-05,FL104,Southwest,Premium Economy,505.75
+2025-06-05,FL104,Southwest,Business,454.61
+2025-06-06,FL104,Delta,Economy,413.88
+2025-06-06,FL104,Delta,Premium Economy,439.0
+2025-06-06,FL104,Delta,Business,135.63
+2025-06-06,FL104,United,Economy,490.89
+2025-06-06,FL104,United,Premium Economy,425.95
+2025-06-06,FL104,United,Business,479.86
+2025-06-06,FL104,Southwest,Economy,503.95
+2025-06-06,FL104,Southwest,Premium Economy,243.82
+2025-06-06,FL104,Southwest,Business,519.48
+2025-06-07,FL104,Delta,Economy,95.43
+2025-06-07,FL104,Delta,Premium Economy,173.08
+2025-06-07,FL104,Delta,Business,500.25
+2025-06-07,FL104,United,Economy,252.04
+2025-06-07,FL104,United,Premium Economy,420.83
+2025-06-07,FL104,United,Business,144.59
+2025-06-07,FL104,Southwest,Economy,468.09
+2025-06-07,FL104,Southwest,Premium Economy,474.78
+2025-06-07,FL104,Southwest,Business,261.56
+2025-06-08,FL104,Delta,Economy,514.79
+2025-06-08,FL104,Delta,Premium Economy,252.07
+2025-06-08,FL104,Delta,Business,348.37
+2025-06-08,FL104,United,Economy,118.16
+2025-06-08,FL104,United,Premium Economy,453.28
+2025-06-08,FL104,United,Business,208.9
+2025-06-08,FL104,Southwest,Economy,263.28
+2025-06-08,FL104,Southwest,Premium Economy,322.66
+2025-06-08,FL104,Southwest,Business,226.32
+2025-06-09,FL104,Delta,Economy,500.35
+2025-06-09,FL104,Delta,Premium Economy,518.77
+2025-06-09,FL104,Delta,Business,142.75
+2025-06-09,FL104,United,Economy,414.39
+2025-06-09,FL104,United,Premium Economy,124.85
+2025-06-09,FL104,United,Business,449.23
+2025-06-09,FL104,Southwest,Economy,293.56
+2025-06-09,FL104,Southwest,Premium Economy,325.31
+2025-06-09,FL104,Southwest,Business,203.37
+2025-06-10,FL104,Delta,Economy,354.89
+2025-06-10,FL104,Delta,Premium Economy,355.58
+2025-06-10,FL104,Delta,Business,349.96
+2025-06-10,FL104,United,Economy,276.47
+2025-06-10,FL104,United,Premium Economy,339.59
+2025-06-10,FL104,United,Business,126.03
+2025-06-10,FL104,Southwest,Economy,188.49
+2025-06-10,FL104,Southwest,Premium Economy,315.15
+2025-06-10,FL104,Southwest,Business,110.15
+2025-06-11,FL104,Delta,Economy,500.3
+2025-06-11,FL104,Delta,Premium Economy,191.92
+2025-06-11,FL104,Delta,Business,105.79
+2025-06-11,FL104,United,Economy,119.74
+2025-06-11,FL104,United,Premium Economy,217.77
+2025-06-11,FL104,United,Business,275.52
+2025-06-11,FL104,Southwest,Economy,518.09
+2025-06-11,FL104,Southwest,Premium Economy,218.6
+2025-06-11,FL104,Southwest,Business,347.31
+2025-06-12,FL104,Delta,Economy,423.26
+2025-06-12,FL104,Delta,Premium Economy,164.47
+2025-06-12,FL104,Delta,Business,480.66
+2025-06-12,FL104,United,Economy,183.25
+2025-06-12,FL104,United,Premium Economy,189.46
+2025-06-12,FL104,United,Business,276.55
+2025-06-12,FL104,Southwest,Economy,345.23
+2025-06-12,FL104,Southwest,Premium Economy,448.24
+2025-06-12,FL104,Southwest,Business,348.93
+2025-06-13,FL104,Delta,Economy,471.45
+2025-06-13,FL104,Delta,Premium Economy,404.47
+2025-06-13,FL104,Delta,Business,478.46
+2025-06-13,FL104,United,Economy,255.32
+2025-06-13,FL104,United,Premium Economy,175.29
+2025-06-13,FL104,United,Business,126.57
+2025-06-13,FL104,Southwest,Economy,379.05
+2025-06-13,FL104,Southwest,Premium Economy,112.12
+2025-06-13,FL104,Southwest,Business,282.44
+2025-06-14,FL104,Delta,Economy,351.04
+2025-06-14,FL104,Delta,Premium Economy,455.23
+2025-06-14,FL104,Delta,Business,340.1
+2025-06-14,FL104,United,Economy,280.34
+2025-06-14,FL104,United,Premium Economy,452.55
+2025-06-14,FL104,United,Business,502.08
+2025-06-14,FL104,Southwest,Economy,91.47
+2025-06-14,FL104,Southwest,Premium Economy,126.95
+2025-06-14,FL104,Southwest,Business,489.52
+2025-06-15,FL104,Delta,Economy,386.91
+2025-06-15,FL104,Delta,Premium Economy,402.26
+2025-06-15,FL104,Delta,Business,112.44
+2025-06-15,FL104,United,Economy,190.75
+2025-06-15,FL104,United,Premium Economy,487.44
+2025-06-15,FL104,United,Business,381.7
+2025-06-15,FL104,Southwest,Economy,143.47
+2025-06-15,FL104,Southwest,Premium Economy,430.62
+2025-06-15,FL104,Southwest,Business,276.9
+2025-06-16,FL104,Delta,Economy,223.98
+2025-06-16,FL104,Delta,Premium Economy,264.81
+2025-06-16,FL104,Delta,Business,288.77
+2025-06-16,FL104,United,Economy,238.8
+2025-06-16,FL104,United,Premium Economy,221.06
+2025-06-16,FL104,United,Business,227.17
+2025-06-16,FL104,Southwest,Economy,340.88
+2025-06-16,FL104,Southwest,Premium Economy,235.72
+2025-06-16,FL104,Southwest,Business,417.11
+2025-06-17,FL104,Delta,Economy,91.56
+2025-06-17,FL104,Delta,Premium Economy,373.15
+2025-06-17,FL104,Delta,Business,123.79
+2025-06-17,FL104,United,Economy,470.54
+2025-06-17,FL104,United,Premium Economy,107.12
+2025-06-17,FL104,United,Business,399.95
+2025-06-17,FL104,Southwest,Economy,256.1
+2025-06-17,FL104,Southwest,Premium Economy,409.2
+2025-06-17,FL104,Southwest,Business,117.56
+2025-06-18,FL104,Delta,Economy,380.86
+2025-06-18,FL104,Delta,Premium Economy,429.69
+2025-06-18,FL104,Delta,Business,127.11
+2025-06-18,FL104,United,Economy,417.17
+2025-06-18,FL104,United,Premium Economy,144.09
+2025-06-18,FL104,United,Business,260.99
+2025-06-18,FL104,Southwest,Economy,363.24
+2025-06-18,FL104,Southwest,Premium Economy,332.4
+2025-06-18,FL104,Southwest,Business,209.0
+2025-06-19,FL104,Delta,Economy,215.15
+2025-06-19,FL104,Delta,Premium Economy,162.59
+2025-06-19,FL104,Delta,Business,280.37
+2025-06-19,FL104,United,Economy,433.71
+2025-06-19,FL104,United,Premium Economy,183.75
+2025-06-19,FL104,United,Business,377.82
+2025-06-19,FL104,Southwest,Economy,482.83
+2025-06-19,FL104,Southwest,Premium Economy,328.95
+2025-06-19,FL104,Southwest,Business,273.82
+2025-06-20,FL104,Delta,Economy,139.64
+2025-06-20,FL104,Delta,Premium Economy,109.46
+2025-06-20,FL104,Delta,Business,192.42
+2025-06-20,FL104,United,Economy,441.38
+2025-06-20,FL104,United,Premium Economy,452.53
+2025-06-20,FL104,United,Business,475.23
+2025-06-20,FL104,Southwest,Economy,361.82
+2025-06-20,FL104,Southwest,Premium Economy,213.25
+2025-06-20,FL104,Southwest,Business,473.22
+2025-05-22,FL105,Delta,Economy,470.56
+2025-05-22,FL105,Delta,Premium Economy,320.99
+2025-05-22,FL105,Delta,Business,162.94
+2025-05-22,FL105,United,Economy,109.98
+2025-05-22,FL105,United,Premium Economy,233.24
+2025-05-22,FL105,United,Business,258.43
+2025-05-22,FL105,Southwest,Economy,387.93
+2025-05-22,FL105,Southwest,Premium Economy,209.21
+2025-05-22,FL105,Southwest,Business,469.94
+2025-05-23,FL105,Delta,Economy,484.19
+2025-05-23,FL105,Delta,Premium Economy,412.61
+2025-05-23,FL105,Delta,Business,467.15
+2025-05-23,FL105,United,Economy,276.02
+2025-05-23,FL105,United,Premium Economy,382.39
+2025-05-23,FL105,United,Business,517.52
+2025-05-23,FL105,Southwest,Economy,174.02
+2025-05-23,FL105,Southwest,Premium Economy,442.75
+2025-05-23,FL105,Southwest,Business,219.04
+2025-05-24,FL105,Delta,Economy,147.37
+2025-05-24,FL105,Delta,Premium Economy,423.99
+2025-05-24,FL105,Delta,Business,398.29
+2025-05-24,FL105,United,Economy,215.59
+2025-05-24,FL105,United,Premium Economy,191.77
+2025-05-24,FL105,United,Business,422.86
+2025-05-24,FL105,Southwest,Economy,358.98
+2025-05-24,FL105,Southwest,Premium Economy,263.65
+2025-05-24,FL105,Southwest,Business,496.31
+2025-05-25,FL105,Delta,Economy,482.44
+2025-05-25,FL105,Delta,Premium Economy,134.5
+2025-05-25,FL105,Delta,Business,177.16
+2025-05-25,FL105,United,Economy,155.74
+2025-05-25,FL105,United,Premium Economy,339.56
+2025-05-25,FL105,United,Business,251.66
+2025-05-25,FL105,Southwest,Economy,174.96
+2025-05-25,FL105,Southwest,Premium Economy,92.72
+2025-05-25,FL105,Southwest,Business,288.4
+2025-05-26,FL105,Delta,Economy,272.48
+2025-05-26,FL105,Delta,Premium Economy,233.74
+2025-05-26,FL105,Delta,Business,338.7
+2025-05-26,FL105,United,Economy,386.73
+2025-05-26,FL105,United,Premium Economy,282.94
+2025-05-26,FL105,United,Business,208.57
+2025-05-26,FL105,Southwest,Economy,344.93
+2025-05-26,FL105,Southwest,Premium Economy,461.28
+2025-05-26,FL105,Southwest,Business,310.25
+2025-05-27,FL105,Delta,Economy,131.32
+2025-05-27,FL105,Delta,Premium Economy,500.7
+2025-05-27,FL105,Delta,Business,513.95
+2025-05-27,FL105,United,Economy,166.34
+2025-05-27,FL105,United,Premium Economy,283.7
+2025-05-27,FL105,United,Business,188.02
+2025-05-27,FL105,Southwest,Economy,288.58
+2025-05-27,FL105,Southwest,Premium Economy,111.05
+2025-05-27,FL105,Southwest,Business,326.3
+2025-05-28,FL105,Delta,Economy,305.34
+2025-05-28,FL105,Delta,Premium Economy,441.91
+2025-05-28,FL105,Delta,Business,222.4
+2025-05-28,FL105,United,Economy,353.81
+2025-05-28,FL105,United,Premium Economy,92.22
+2025-05-28,FL105,United,Business,416.94
+2025-05-28,FL105,Southwest,Economy,503.03
+2025-05-28,FL105,Southwest,Premium Economy,343.08
+2025-05-28,FL105,Southwest,Business,149.75
+2025-05-29,FL105,Delta,Economy,467.19
+2025-05-29,FL105,Delta,Premium Economy,351.96
+2025-05-29,FL105,Delta,Business,177.82
+2025-05-29,FL105,United,Economy,408.47
+2025-05-29,FL105,United,Premium Economy,467.18
+2025-05-29,FL105,United,Business,230.39
+2025-05-29,FL105,Southwest,Economy,447.62
+2025-05-29,FL105,Southwest,Premium Economy,112.64
+2025-05-29,FL105,Southwest,Business,348.36
+2025-05-30,FL105,Delta,Economy,114.15
+2025-05-30,FL105,Delta,Premium Economy,439.76
+2025-05-30,FL105,Delta,Business,336.26
+2025-05-30,FL105,United,Economy,434.12
+2025-05-30,FL105,United,Premium Economy,366.92
+2025-05-30,FL105,United,Business,415.2
+2025-05-30,FL105,Southwest,Economy,261.62
+2025-05-30,FL105,Southwest,Premium Economy,103.81
+2025-05-30,FL105,Southwest,Business,350.2
+2025-05-31,FL105,Delta,Economy,158.17
+2025-05-31,FL105,Delta,Premium Economy,211.84
+2025-05-31,FL105,Delta,Business,514.57
+2025-05-31,FL105,United,Economy,504.78
+2025-05-31,FL105,United,Premium Economy,500.33
+2025-05-31,FL105,United,Business,276.68
+2025-05-31,FL105,Southwest,Economy,296.48
+2025-05-31,FL105,Southwest,Premium Economy,418.41
+2025-05-31,FL105,Southwest,Business,459.83
+2025-06-01,FL105,Delta,Economy,328.85
+2025-06-01,FL105,Delta,Premium Economy,407.62
+2025-06-01,FL105,Delta,Business,196.92
+2025-06-01,FL105,United,Economy,483.67
+2025-06-01,FL105,United,Premium Economy,115.13
+2025-06-01,FL105,United,Business,315.31
+2025-06-01,FL105,Southwest,Economy,319.38
+2025-06-01,FL105,Southwest,Premium Economy,362.18
+2025-06-01,FL105,Southwest,Business,269.13
+2025-06-02,FL105,Delta,Economy,334.74
+2025-06-02,FL105,Delta,Premium Economy,340.18
+2025-06-02,FL105,Delta,Business,499.56
+2025-06-02,FL105,United,Economy,201.07
+2025-06-02,FL105,United,Premium Economy,440.06
+2025-06-02,FL105,United,Business,351.91
+2025-06-02,FL105,Southwest,Economy,280.48
+2025-06-02,FL105,Southwest,Premium Economy,515.34
+2025-06-02,FL105,Southwest,Business,100.68
+2025-06-03,FL105,Delta,Economy,149.15
+2025-06-03,FL105,Delta,Premium Economy,413.28
+2025-06-03,FL105,Delta,Business,320.29
+2025-06-03,FL105,United,Economy,285.46
+2025-06-03,FL105,United,Premium Economy,386.63
+2025-06-03,FL105,United,Business,389.6
+2025-06-03,FL105,Southwest,Economy,471.81
+2025-06-03,FL105,Southwest,Premium Economy,315.8
+2025-06-03,FL105,Southwest,Business,254.95
+2025-06-04,FL105,Delta,Economy,120.13
+2025-06-04,FL105,Delta,Premium Economy,129.3
+2025-06-04,FL105,Delta,Business,258.67
+2025-06-04,FL105,United,Economy,241.54
+2025-06-04,FL105,United,Premium Economy,412.9
+2025-06-04,FL105,United,Business,410.52
+2025-06-04,FL105,Southwest,Economy,459.4
+2025-06-04,FL105,Southwest,Premium Economy,281.91
+2025-06-04,FL105,Southwest,Business,506.88
+2025-06-05,FL105,Delta,Economy,441.68
+2025-06-05,FL105,Delta,Premium Economy,97.74
+2025-06-05,FL105,Delta,Business,364.04
+2025-06-05,FL105,United,Economy,275.75
+2025-06-05,FL105,United,Premium Economy,455.3
+2025-06-05,FL105,United,Business,140.03
+2025-06-05,FL105,Southwest,Economy,256.87
+2025-06-05,FL105,Southwest,Premium Economy,356.56
+2025-06-05,FL105,Southwest,Business,289.54
+2025-06-06,FL105,Delta,Economy,354.8
+2025-06-06,FL105,Delta,Premium Economy,130.73
+2025-06-06,FL105,Delta,Business,353.19
+2025-06-06,FL105,United,Economy,367.88
+2025-06-06,FL105,United,Premium Economy,425.65
+2025-06-06,FL105,United,Business,189.58
+2025-06-06,FL105,Southwest,Economy,382.25
+2025-06-06,FL105,Southwest,Premium Economy,437.02
+2025-06-06,FL105,Southwest,Business,279.82
+2025-06-07,FL105,Delta,Economy,308.2
+2025-06-07,FL105,Delta,Premium Economy,266.29
+2025-06-07,FL105,Delta,Business,368.29
+2025-06-07,FL105,United,Economy,443.06
+2025-06-07,FL105,United,Premium Economy,194.96
+2025-06-07,FL105,United,Business,392.07
+2025-06-07,FL105,Southwest,Economy,491.04
+2025-06-07,FL105,Southwest,Premium Economy,409.8
+2025-06-07,FL105,Southwest,Business,274.6
+2025-06-08,FL105,Delta,Economy,171.3
+2025-06-08,FL105,Delta,Premium Economy,454.76
+2025-06-08,FL105,Delta,Business,510.75
+2025-06-08,FL105,United,Economy,307.77
+2025-06-08,FL105,United,Premium Economy,414.97
+2025-06-08,FL105,United,Business,460.61
+2025-06-08,FL105,Southwest,Economy,385.59
+2025-06-08,FL105,Southwest,Premium Economy,463.08
+2025-06-08,FL105,Southwest,Business,463.55
+2025-06-09,FL105,Delta,Economy,160.89
+2025-06-09,FL105,Delta,Premium Economy,174.77
+2025-06-09,FL105,Delta,Business,515.48
+2025-06-09,FL105,United,Economy,118.47
+2025-06-09,FL105,United,Premium Economy,498.03
+2025-06-09,FL105,United,Business,452.02
+2025-06-09,FL105,Southwest,Economy,486.5
+2025-06-09,FL105,Southwest,Premium Economy,129.26
+2025-06-09,FL105,Southwest,Business,264.89
+2025-06-10,FL105,Delta,Economy,466.42
+2025-06-10,FL105,Delta,Premium Economy,154.91
+2025-06-10,FL105,Delta,Business,429.46
+2025-06-10,FL105,United,Economy,498.43
+2025-06-10,FL105,United,Premium Economy,291.75
+2025-06-10,FL105,United,Business,435.19
+2025-06-10,FL105,Southwest,Economy,431.37
+2025-06-10,FL105,Southwest,Premium Economy,111.0
+2025-06-10,FL105,Southwest,Business,303.69
+2025-06-11,FL105,Delta,Economy,92.34
+2025-06-11,FL105,Delta,Premium Economy,320.24
+2025-06-11,FL105,Delta,Business,299.02
+2025-06-11,FL105,United,Economy,400.8
+2025-06-11,FL105,United,Premium Economy,262.48
+2025-06-11,FL105,United,Business,378.6
+2025-06-11,FL105,Southwest,Economy,450.72
+2025-06-11,FL105,Southwest,Premium Economy,238.56
+2025-06-11,FL105,Southwest,Business,203.7
+2025-06-12,FL105,Delta,Economy,319.17
+2025-06-12,FL105,Delta,Premium Economy,423.04
+2025-06-12,FL105,Delta,Business,387.97
+2025-06-12,FL105,United,Economy,132.89
+2025-06-12,FL105,United,Premium Economy,491.77
+2025-06-12,FL105,United,Business,242.42
+2025-06-12,FL105,Southwest,Economy,497.5
+2025-06-12,FL105,Southwest,Premium Economy,466.72
+2025-06-12,FL105,Southwest,Business,452.02
+2025-06-13,FL105,Delta,Economy,433.55
+2025-06-13,FL105,Delta,Premium Economy,201.23
+2025-06-13,FL105,Delta,Business,391.17
+2025-06-13,FL105,United,Economy,231.19
+2025-06-13,FL105,United,Premium Economy,160.9
+2025-06-13,FL105,United,Business,418.02
+2025-06-13,FL105,Southwest,Economy,502.36
+2025-06-13,FL105,Southwest,Premium Economy,321.48
+2025-06-13,FL105,Southwest,Business,284.47
+2025-06-14,FL105,Delta,Economy,452.86
+2025-06-14,FL105,Delta,Premium Economy,237.37
+2025-06-14,FL105,Delta,Business,405.75
+2025-06-14,FL105,United,Economy,353.94
+2025-06-14,FL105,United,Premium Economy,193.19
+2025-06-14,FL105,United,Business,513.94
+2025-06-14,FL105,Southwest,Economy,135.05
+2025-06-14,FL105,Southwest,Premium Economy,367.01
+2025-06-14,FL105,Southwest,Business,282.77
+2025-06-15,FL105,Delta,Economy,220.95
+2025-06-15,FL105,Delta,Premium Economy,356.83
+2025-06-15,FL105,Delta,Business,377.86
+2025-06-15,FL105,United,Economy,271.13
+2025-06-15,FL105,United,Premium Economy,341.91
+2025-06-15,FL105,United,Business,158.52
+2025-06-15,FL105,Southwest,Economy,235.5
+2025-06-15,FL105,Southwest,Premium Economy,498.82
+2025-06-15,FL105,Southwest,Business,115.84
+2025-06-16,FL105,Delta,Economy,187.57
+2025-06-16,FL105,Delta,Premium Economy,487.28
+2025-06-16,FL105,Delta,Business,376.91
+2025-06-16,FL105,United,Economy,98.3
+2025-06-16,FL105,United,Premium Economy,297.19
+2025-06-16,FL105,United,Business,456.04
+2025-06-16,FL105,Southwest,Economy,446.01
+2025-06-16,FL105,Southwest,Premium Economy,228.47
+2025-06-16,FL105,Southwest,Business,161.91
+2025-06-17,FL105,Delta,Economy,454.62
+2025-06-17,FL105,Delta,Premium Economy,129.17
+2025-06-17,FL105,Delta,Business,250.79
+2025-06-17,FL105,United,Economy,101.07
+2025-06-17,FL105,United,Premium Economy,272.25
+2025-06-17,FL105,United,Business,311.42
+2025-06-17,FL105,Southwest,Economy,519.76
+2025-06-17,FL105,Southwest,Premium Economy,442.98
+2025-06-17,FL105,Southwest,Business,165.82
+2025-06-18,FL105,Delta,Economy,167.24
+2025-06-18,FL105,Delta,Premium Economy,406.41
+2025-06-18,FL105,Delta,Business,502.19
+2025-06-18,FL105,United,Economy,352.8
+2025-06-18,FL105,United,Premium Economy,328.28
+2025-06-18,FL105,United,Business,256.55
+2025-06-18,FL105,Southwest,Economy,226.57
+2025-06-18,FL105,Southwest,Premium Economy,224.86
+2025-06-18,FL105,Southwest,Business,496.68
+2025-06-19,FL105,Delta,Economy,201.06
+2025-06-19,FL105,Delta,Premium Economy,458.02
+2025-06-19,FL105,Delta,Business,426.86
+2025-06-19,FL105,United,Economy,512.94
+2025-06-19,FL105,United,Premium Economy,111.97
+2025-06-19,FL105,United,Business,296.14
+2025-06-19,FL105,Southwest,Economy,312.01
+2025-06-19,FL105,Southwest,Premium Economy,449.54
+2025-06-19,FL105,Southwest,Business,110.51
+2025-06-20,FL105,Delta,Economy,162.75
+2025-06-20,FL105,Delta,Premium Economy,217.69
+2025-06-20,FL105,Delta,Business,185.02
+2025-06-20,FL105,United,Economy,382.28
+2025-06-20,FL105,United,Premium Economy,504.86
+2025-06-20,FL105,United,Business,228.85
+2025-06-20,FL105,Southwest,Economy,417.87
+2025-06-20,FL105,Southwest,Premium Economy,200.86
+2025-06-20,FL105,Southwest,Business,430.49
+2025-05-22,FL106,Delta,Economy,487.43
+2025-05-22,FL106,Delta,Premium Economy,415.11
+2025-05-22,FL106,Delta,Business,216.88
+2025-05-22,FL106,United,Economy,124.93
+2025-05-22,FL106,United,Premium Economy,185.0
+2025-05-22,FL106,United,Business,226.72
+2025-05-22,FL106,Southwest,Economy,458.09
+2025-05-22,FL106,Southwest,Premium Economy,118.55
+2025-05-22,FL106,Southwest,Business,187.99
+2025-05-23,FL106,Delta,Economy,137.2
+2025-05-23,FL106,Delta,Premium Economy,494.58
+2025-05-23,FL106,Delta,Business,391.63
+2025-05-23,FL106,United,Economy,314.14
+2025-05-23,FL106,United,Premium Economy,399.76
+2025-05-23,FL106,United,Business,137.93
+2025-05-23,FL106,Southwest,Economy,315.01
+2025-05-23,FL106,Southwest,Premium Economy,437.17
+2025-05-23,FL106,Southwest,Business,476.26
+2025-05-24,FL106,Delta,Economy,438.05
+2025-05-24,FL106,Delta,Premium Economy,291.79
+2025-05-24,FL106,Delta,Business,167.7
+2025-05-24,FL106,United,Economy,128.39
+2025-05-24,FL106,United,Premium Economy,175.2
+2025-05-24,FL106,United,Business,188.74
+2025-05-24,FL106,Southwest,Economy,518.01
+2025-05-24,FL106,Southwest,Premium Economy,138.45
+2025-05-24,FL106,Southwest,Business,368.8
+2025-05-25,FL106,Delta,Economy,462.34
+2025-05-25,FL106,Delta,Premium Economy,284.08
+2025-05-25,FL106,Delta,Business,404.17
+2025-05-25,FL106,United,Economy,281.48
+2025-05-25,FL106,United,Premium Economy,487.81
+2025-05-25,FL106,United,Business,330.51
+2025-05-25,FL106,Southwest,Economy,388.16
+2025-05-25,FL106,Southwest,Premium Economy,419.35
+2025-05-25,FL106,Southwest,Business,155.19
+2025-05-26,FL106,Delta,Economy,262.11
+2025-05-26,FL106,Delta,Premium Economy,167.15
+2025-05-26,FL106,Delta,Business,164.27
+2025-05-26,FL106,United,Economy,506.8
+2025-05-26,FL106,United,Premium Economy,502.02
+2025-05-26,FL106,United,Business,223.95
+2025-05-26,FL106,Southwest,Economy,280.38
+2025-05-26,FL106,Southwest,Premium Economy,246.23
+2025-05-26,FL106,Southwest,Business,450.45
+2025-05-27,FL106,Delta,Economy,315.4
+2025-05-27,FL106,Delta,Premium Economy,403.79
+2025-05-27,FL106,Delta,Business,125.73
+2025-05-27,FL106,United,Economy,211.62
+2025-05-27,FL106,United,Premium Economy,497.75
+2025-05-27,FL106,United,Business,182.75
+2025-05-27,FL106,Southwest,Economy,454.6
+2025-05-27,FL106,Southwest,Premium Economy,187.04
+2025-05-27,FL106,Southwest,Business,120.56
+2025-05-28,FL106,Delta,Economy,166.73
+2025-05-28,FL106,Delta,Premium Economy,157.55
+2025-05-28,FL106,Delta,Business,112.35
+2025-05-28,FL106,United,Economy,289.76
+2025-05-28,FL106,United,Premium Economy,419.25
+2025-05-28,FL106,United,Business,136.38
+2025-05-28,FL106,Southwest,Economy,399.48
+2025-05-28,FL106,Southwest,Premium Economy,324.85
+2025-05-28,FL106,Southwest,Business,358.62
+2025-05-29,FL106,Delta,Economy,121.2
+2025-05-29,FL106,Delta,Premium Economy,319.65
+2025-05-29,FL106,Delta,Business,291.65
+2025-05-29,FL106,United,Economy,233.21
+2025-05-29,FL106,United,Premium Economy,443.4
+2025-05-29,FL106,United,Business,134.9
+2025-05-29,FL106,Southwest,Economy,161.02
+2025-05-29,FL106,Southwest,Premium Economy,92.27
+2025-05-29,FL106,Southwest,Business,188.27
+2025-05-30,FL106,Delta,Economy,199.97
+2025-05-30,FL106,Delta,Premium Economy,278.72
+2025-05-30,FL106,Delta,Business,412.14
+2025-05-30,FL106,United,Economy,187.58
+2025-05-30,FL106,United,Premium Economy,497.05
+2025-05-30,FL106,United,Business,170.18
+2025-05-30,FL106,Southwest,Economy,492.74
+2025-05-30,FL106,Southwest,Premium Economy,91.36
+2025-05-30,FL106,Southwest,Business,149.68
+2025-05-31,FL106,Delta,Economy,271.05
+2025-05-31,FL106,Delta,Premium Economy,327.63
+2025-05-31,FL106,Delta,Business,175.62
+2025-05-31,FL106,United,Economy,382.43
+2025-05-31,FL106,United,Premium Economy,347.79
+2025-05-31,FL106,United,Business,103.01
+2025-05-31,FL106,Southwest,Economy,189.67
+2025-05-31,FL106,Southwest,Premium Economy,121.54
+2025-05-31,FL106,Southwest,Business,470.79
+2025-06-01,FL106,Delta,Economy,245.21
+2025-06-01,FL106,Delta,Premium Economy,326.54
+2025-06-01,FL106,Delta,Business,463.39
+2025-06-01,FL106,United,Economy,244.23
+2025-06-01,FL106,United,Premium Economy,336.54
+2025-06-01,FL106,United,Business,351.19
+2025-06-01,FL106,Southwest,Economy,253.25
+2025-06-01,FL106,Southwest,Premium Economy,346.27
+2025-06-01,FL106,Southwest,Business,142.28
+2025-06-02,FL106,Delta,Economy,268.42
+2025-06-02,FL106,Delta,Premium Economy,503.57
+2025-06-02,FL106,Delta,Business,492.94
+2025-06-02,FL106,United,Economy,407.72
+2025-06-02,FL106,United,Premium Economy,405.63
+2025-06-02,FL106,United,Business,178.11
+2025-06-02,FL106,Southwest,Economy,200.7
+2025-06-02,FL106,Southwest,Premium Economy,454.7
+2025-06-02,FL106,Southwest,Business,500.74
+2025-06-03,FL106,Delta,Economy,140.45
+2025-06-03,FL106,Delta,Premium Economy,217.18
+2025-06-03,FL106,Delta,Business,509.97
+2025-06-03,FL106,United,Economy,388.31
+2025-06-03,FL106,United,Premium Economy,424.78
+2025-06-03,FL106,United,Business,441.88
+2025-06-03,FL106,Southwest,Economy,236.93
+2025-06-03,FL106,Southwest,Premium Economy,412.79
+2025-06-03,FL106,Southwest,Business,467.56
+2025-06-04,FL106,Delta,Economy,458.5
+2025-06-04,FL106,Delta,Premium Economy,505.76
+2025-06-04,FL106,Delta,Business,158.5
+2025-06-04,FL106,United,Economy,367.28
+2025-06-04,FL106,United,Premium Economy,346.46
+2025-06-04,FL106,United,Business,124.28
+2025-06-04,FL106,Southwest,Economy,229.05
+2025-06-04,FL106,Southwest,Premium Economy,301.72
+2025-06-04,FL106,Southwest,Business,289.46
+2025-06-05,FL106,Delta,Economy,421.44
+2025-06-05,FL106,Delta,Premium Economy,299.27
+2025-06-05,FL106,Delta,Business,293.6
+2025-06-05,FL106,United,Economy,404.92
+2025-06-05,FL106,United,Premium Economy,295.18
+2025-06-05,FL106,United,Business,128.63
+2025-06-05,FL106,Southwest,Economy,199.14
+2025-06-05,FL106,Southwest,Premium Economy,112.68
+2025-06-05,FL106,Southwest,Business,103.85
+2025-06-06,FL106,Delta,Economy,326.16
+2025-06-06,FL106,Delta,Premium Economy,405.25
+2025-06-06,FL106,Delta,Business,214.67
+2025-06-06,FL106,United,Economy,115.07
+2025-06-06,FL106,United,Premium Economy,316.55
+2025-06-06,FL106,United,Business,242.82
+2025-06-06,FL106,Southwest,Economy,259.32
+2025-06-06,FL106,Southwest,Premium Economy,490.87
+2025-06-06,FL106,Southwest,Business,211.78
+2025-06-07,FL106,Delta,Economy,182.28
+2025-06-07,FL106,Delta,Premium Economy,272.35
+2025-06-07,FL106,Delta,Business,214.49
+2025-06-07,FL106,United,Economy,136.6
+2025-06-07,FL106,United,Premium Economy,264.16
+2025-06-07,FL106,United,Business,344.63
+2025-06-07,FL106,Southwest,Economy,167.21
+2025-06-07,FL106,Southwest,Premium Economy,110.21
+2025-06-07,FL106,Southwest,Business,516.5
+2025-06-08,FL106,Delta,Economy,395.35
+2025-06-08,FL106,Delta,Premium Economy,147.27
+2025-06-08,FL106,Delta,Business,99.21
+2025-06-08,FL106,United,Economy,341.89
+2025-06-08,FL106,United,Premium Economy,178.0
+2025-06-08,FL106,United,Business,119.08
+2025-06-08,FL106,Southwest,Economy,429.39
+2025-06-08,FL106,Southwest,Premium Economy,477.37
+2025-06-08,FL106,Southwest,Business,326.55
+2025-06-09,FL106,Delta,Economy,478.82
+2025-06-09,FL106,Delta,Premium Economy,345.47
+2025-06-09,FL106,Delta,Business,370.23
+2025-06-09,FL106,United,Economy,133.72
+2025-06-09,FL106,United,Premium Economy,333.06
+2025-06-09,FL106,United,Business,99.76
+2025-06-09,FL106,Southwest,Economy,126.61
+2025-06-09,FL106,Southwest,Premium Economy,240.54
+2025-06-09,FL106,Southwest,Business,277.57
+2025-06-10,FL106,Delta,Economy,395.46
+2025-06-10,FL106,Delta,Premium Economy,405.59
+2025-06-10,FL106,Delta,Business,156.14
+2025-06-10,FL106,United,Economy,234.24
+2025-06-10,FL106,United,Premium Economy,360.37
+2025-06-10,FL106,United,Business,337.28
+2025-06-10,FL106,Southwest,Economy,505.61
+2025-06-10,FL106,Southwest,Premium Economy,485.97
+2025-06-10,FL106,Southwest,Business,162.59
+2025-06-11,FL106,Delta,Economy,130.73
+2025-06-11,FL106,Delta,Premium Economy,409.96
+2025-06-11,FL106,Delta,Business,248.24
+2025-06-11,FL106,United,Economy,382.63
+2025-06-11,FL106,United,Premium Economy,458.71
+2025-06-11,FL106,United,Business,475.03
+2025-06-11,FL106,Southwest,Economy,278.69
+2025-06-11,FL106,Southwest,Premium Economy,449.99
+2025-06-11,FL106,Southwest,Business,465.29
+2025-06-12,FL106,Delta,Economy,512.5
+2025-06-12,FL106,Delta,Premium Economy,102.2
+2025-06-12,FL106,Delta,Business,391.63
+2025-06-12,FL106,United,Economy,98.3
+2025-06-12,FL106,United,Premium Economy,150.67
+2025-06-12,FL106,United,Business,191.87
+2025-06-12,FL106,Southwest,Economy,417.07
+2025-06-12,FL106,Southwest,Premium Economy,407.18
+2025-06-12,FL106,Southwest,Business,494.91
+2025-06-13,FL106,Delta,Economy,357.85
+2025-06-13,FL106,Delta,Premium Economy,417.13
+2025-06-13,FL106,Delta,Business,517.59
+2025-06-13,FL106,United,Economy,311.99
+2025-06-13,FL106,United,Premium Economy,387.98
+2025-06-13,FL106,United,Business,487.92
+2025-06-13,FL106,Southwest,Economy,279.24
+2025-06-13,FL106,Southwest,Premium Economy,180.23
+2025-06-13,FL106,Southwest,Business,473.12
+2025-06-14,FL106,Delta,Economy,96.72
+2025-06-14,FL106,Delta,Premium Economy,489.21
+2025-06-14,FL106,Delta,Business,392.13
+2025-06-14,FL106,United,Economy,297.46
+2025-06-14,FL106,United,Premium Economy,253.3
+2025-06-14,FL106,United,Business,320.15
+2025-06-14,FL106,Southwest,Economy,241.25
+2025-06-14,FL106,Southwest,Premium Economy,353.39
+2025-06-14,FL106,Southwest,Business,96.32
+2025-06-15,FL106,Delta,Economy,171.43
+2025-06-15,FL106,Delta,Premium Economy,153.29
+2025-06-15,FL106,Delta,Business,210.94
+2025-06-15,FL106,United,Economy,180.84
+2025-06-15,FL106,United,Premium Economy,373.43
+2025-06-15,FL106,United,Business,159.91
+2025-06-15,FL106,Southwest,Economy,135.86
+2025-06-15,FL106,Southwest,Premium Economy,283.35
+2025-06-15,FL106,Southwest,Business,429.03
+2025-06-16,FL106,Delta,Economy,470.19
+2025-06-16,FL106,Delta,Premium Economy,496.19
+2025-06-16,FL106,Delta,Business,477.25
+2025-06-16,FL106,United,Economy,141.1
+2025-06-16,FL106,United,Premium Economy,372.76
+2025-06-16,FL106,United,Business,138.35
+2025-06-16,FL106,Southwest,Economy,337.27
+2025-06-16,FL106,Southwest,Premium Economy,419.21
+2025-06-16,FL106,Southwest,Business,215.93
+2025-06-17,FL106,Delta,Economy,354.29
+2025-06-17,FL106,Delta,Premium Economy,121.7
+2025-06-17,FL106,Delta,Business,500.18
+2025-06-17,FL106,United,Economy,369.71
+2025-06-17,FL106,United,Premium Economy,182.29
+2025-06-17,FL106,United,Business,275.9
+2025-06-17,FL106,Southwest,Economy,489.66
+2025-06-17,FL106,Southwest,Premium Economy,178.6
+2025-06-17,FL106,Southwest,Business,288.85
+2025-06-18,FL106,Delta,Economy,422.45
+2025-06-18,FL106,Delta,Premium Economy,385.07
+2025-06-18,FL106,Delta,Business,135.15
+2025-06-18,FL106,United,Economy,260.73
+2025-06-18,FL106,United,Premium Economy,187.92
+2025-06-18,FL106,United,Business,454.99
+2025-06-18,FL106,Southwest,Economy,124.56
+2025-06-18,FL106,Southwest,Premium Economy,257.03
+2025-06-18,FL106,Southwest,Business,212.84
+2025-06-19,FL106,Delta,Economy,233.63
+2025-06-19,FL106,Delta,Premium Economy,123.36
+2025-06-19,FL106,Delta,Business,162.05
+2025-06-19,FL106,United,Economy,122.63
+2025-06-19,FL106,United,Premium Economy,281.67
+2025-06-19,FL106,United,Business,322.13
+2025-06-19,FL106,Southwest,Economy,394.08
+2025-06-19,FL106,Southwest,Premium Economy,296.07
+2025-06-19,FL106,Southwest,Business,410.08
+2025-06-20,FL106,Delta,Economy,247.94
+2025-06-20,FL106,Delta,Premium Economy,426.28
+2025-06-20,FL106,Delta,Business,202.98
+2025-06-20,FL106,United,Economy,191.59
+2025-06-20,FL106,United,Premium Economy,270.93
+2025-06-20,FL106,United,Business,515.6
+2025-06-20,FL106,Southwest,Economy,469.89
+2025-06-20,FL106,Southwest,Premium Economy,282.28
+2025-06-20,FL106,Southwest,Business,252.13
+2025-05-22,FL107,Delta,Economy,512.86
+2025-05-22,FL107,Delta,Premium Economy,418.54
+2025-05-22,FL107,Delta,Business,317.29
+2025-05-22,FL107,United,Economy,109.11
+2025-05-22,FL107,United,Premium Economy,423.98
+2025-05-22,FL107,United,Business,494.01
+2025-05-22,FL107,Southwest,Economy,300.17
+2025-05-22,FL107,Southwest,Premium Economy,354.25
+2025-05-22,FL107,Southwest,Business,172.7
+2025-05-23,FL107,Delta,Economy,101.7
+2025-05-23,FL107,Delta,Premium Economy,426.18
+2025-05-23,FL107,Delta,Business,508.6
+2025-05-23,FL107,United,Economy,244.99
+2025-05-23,FL107,United,Premium Economy,489.52
+2025-05-23,FL107,United,Business,145.13
+2025-05-23,FL107,Southwest,Economy,501.49
+2025-05-23,FL107,Southwest,Premium Economy,410.34
+2025-05-23,FL107,Southwest,Business,330.41
+2025-05-24,FL107,Delta,Economy,122.61
+2025-05-24,FL107,Delta,Premium Economy,496.99
+2025-05-24,FL107,Delta,Business,209.88
+2025-05-24,FL107,United,Economy,283.25
+2025-05-24,FL107,United,Premium Economy,271.44
+2025-05-24,FL107,United,Business,342.52
+2025-05-24,FL107,Southwest,Economy,465.11
+2025-05-24,FL107,Southwest,Premium Economy,267.86
+2025-05-24,FL107,Southwest,Business,347.29
+2025-05-25,FL107,Delta,Economy,467.07
+2025-05-25,FL107,Delta,Premium Economy,226.13
+2025-05-25,FL107,Delta,Business,119.69
+2025-05-25,FL107,United,Economy,294.83
+2025-05-25,FL107,United,Premium Economy,475.41
+2025-05-25,FL107,United,Business,176.0
+2025-05-25,FL107,Southwest,Economy,510.33
+2025-05-25,FL107,Southwest,Premium Economy,339.16
+2025-05-25,FL107,Southwest,Business,443.73
+2025-05-26,FL107,Delta,Economy,222.88
+2025-05-26,FL107,Delta,Premium Economy,281.81
+2025-05-26,FL107,Delta,Business,121.64
+2025-05-26,FL107,United,Economy,218.59
+2025-05-26,FL107,United,Premium Economy,282.37
+2025-05-26,FL107,United,Business,514.88
+2025-05-26,FL107,Southwest,Economy,489.51
+2025-05-26,FL107,Southwest,Premium Economy,303.19
+2025-05-26,FL107,Southwest,Business,165.72
+2025-05-27,FL107,Delta,Economy,236.99
+2025-05-27,FL107,Delta,Premium Economy,378.37
+2025-05-27,FL107,Delta,Business,209.19
+2025-05-27,FL107,United,Economy,338.76
+2025-05-27,FL107,United,Premium Economy,336.05
+2025-05-27,FL107,United,Business,350.23
+2025-05-27,FL107,Southwest,Economy,280.66
+2025-05-27,FL107,Southwest,Premium Economy,419.68
+2025-05-27,FL107,Southwest,Business,304.32
+2025-05-28,FL107,Delta,Economy,359.13
+2025-05-28,FL107,Delta,Premium Economy,236.45
+2025-05-28,FL107,Delta,Business,496.19
+2025-05-28,FL107,United,Economy,345.41
+2025-05-28,FL107,United,Premium Economy,221.02
+2025-05-28,FL107,United,Business,302.08
+2025-05-28,FL107,Southwest,Economy,478.46
+2025-05-28,FL107,Southwest,Premium Economy,434.88
+2025-05-28,FL107,Southwest,Business,182.15
+2025-05-29,FL107,Delta,Economy,256.35
+2025-05-29,FL107,Delta,Premium Economy,130.17
+2025-05-29,FL107,Delta,Business,159.99
+2025-05-29,FL107,United,Economy,410.92
+2025-05-29,FL107,United,Premium Economy,431.79
+2025-05-29,FL107,United,Business,493.96
+2025-05-29,FL107,Southwest,Economy,327.69
+2025-05-29,FL107,Southwest,Premium Economy,105.45
+2025-05-29,FL107,Southwest,Business,289.97
+2025-05-30,FL107,Delta,Economy,417.62
+2025-05-30,FL107,Delta,Premium Economy,290.2
+2025-05-30,FL107,Delta,Business,131.45
+2025-05-30,FL107,United,Economy,486.3
+2025-05-30,FL107,United,Premium Economy,348.43
+2025-05-30,FL107,United,Business,454.15
+2025-05-30,FL107,Southwest,Economy,167.96
+2025-05-30,FL107,Southwest,Premium Economy,336.0
+2025-05-30,FL107,Southwest,Business,241.18
+2025-05-31,FL107,Delta,Economy,483.28
+2025-05-31,FL107,Delta,Premium Economy,353.45
+2025-05-31,FL107,Delta,Business,205.56
+2025-05-31,FL107,United,Economy,206.96
+2025-05-31,FL107,United,Premium Economy,103.96
+2025-05-31,FL107,United,Business,142.45
+2025-05-31,FL107,Southwest,Economy,130.26
+2025-05-31,FL107,Southwest,Premium Economy,233.47
+2025-05-31,FL107,Southwest,Business,275.29
+2025-06-01,FL107,Delta,Economy,142.74
+2025-06-01,FL107,Delta,Premium Economy,437.97
+2025-06-01,FL107,Delta,Business,155.01
+2025-06-01,FL107,United,Economy,92.92
+2025-06-01,FL107,United,Premium Economy,334.31
+2025-06-01,FL107,United,Business,178.06
+2025-06-01,FL107,Southwest,Economy,358.58
+2025-06-01,FL107,Southwest,Premium Economy,133.91
+2025-06-01,FL107,Southwest,Business,110.46
+2025-06-02,FL107,Delta,Economy,474.42
+2025-06-02,FL107,Delta,Premium Economy,161.73
+2025-06-02,FL107,Delta,Business,136.52
+2025-06-02,FL107,United,Economy,124.3
+2025-06-02,FL107,United,Premium Economy,145.41
+2025-06-02,FL107,United,Business,285.34
+2025-06-02,FL107,Southwest,Economy,373.31
+2025-06-02,FL107,Southwest,Premium Economy,381.73
+2025-06-02,FL107,Southwest,Business,309.11
+2025-06-03,FL107,Delta,Economy,352.37
+2025-06-03,FL107,Delta,Premium Economy,234.9
+2025-06-03,FL107,Delta,Business,334.32
+2025-06-03,FL107,United,Economy,352.07
+2025-06-03,FL107,United,Premium Economy,250.77
+2025-06-03,FL107,United,Business,345.47
+2025-06-03,FL107,Southwest,Economy,419.53
+2025-06-03,FL107,Southwest,Premium Economy,245.98
+2025-06-03,FL107,Southwest,Business,141.14
+2025-06-04,FL107,Delta,Economy,287.68
+2025-06-04,FL107,Delta,Premium Economy,516.1
+2025-06-04,FL107,Delta,Business,445.95
+2025-06-04,FL107,United,Economy,185.06
+2025-06-04,FL107,United,Premium Economy,242.26
+2025-06-04,FL107,United,Business,304.52
+2025-06-04,FL107,Southwest,Economy,328.64
+2025-06-04,FL107,Southwest,Premium Economy,138.96
+2025-06-04,FL107,Southwest,Business,352.19
+2025-06-05,FL107,Delta,Economy,325.76
+2025-06-05,FL107,Delta,Premium Economy,103.72
+2025-06-05,FL107,Delta,Business,219.14
+2025-06-05,FL107,United,Economy,148.6
+2025-06-05,FL107,United,Premium Economy,161.47
+2025-06-05,FL107,United,Business,234.13
+2025-06-05,FL107,Southwest,Economy,237.42
+2025-06-05,FL107,Southwest,Premium Economy,346.09
+2025-06-05,FL107,Southwest,Business,322.26
+2025-06-06,FL107,Delta,Economy,131.96
+2025-06-06,FL107,Delta,Premium Economy,407.4
+2025-06-06,FL107,Delta,Business,402.33
+2025-06-06,FL107,United,Economy,328.89
+2025-06-06,FL107,United,Premium Economy,156.15
+2025-06-06,FL107,United,Business,328.21
+2025-06-06,FL107,Southwest,Economy,227.06
+2025-06-06,FL107,Southwest,Premium Economy,300.45
+2025-06-06,FL107,Southwest,Business,405.15
+2025-06-07,FL107,Delta,Economy,258.54
+2025-06-07,FL107,Delta,Premium Economy,311.34
+2025-06-07,FL107,Delta,Business,346.08
+2025-06-07,FL107,United,Economy,213.15
+2025-06-07,FL107,United,Premium Economy,173.61
+2025-06-07,FL107,United,Business,303.65
+2025-06-07,FL107,Southwest,Economy,120.28
+2025-06-07,FL107,Southwest,Premium Economy,507.86
+2025-06-07,FL107,Southwest,Business,168.57
+2025-06-08,FL107,Delta,Economy,232.42
+2025-06-08,FL107,Delta,Premium Economy,233.81
+2025-06-08,FL107,Delta,Business,240.06
+2025-06-08,FL107,United,Economy,109.31
+2025-06-08,FL107,United,Premium Economy,272.23
+2025-06-08,FL107,United,Business,112.04
+2025-06-08,FL107,Southwest,Economy,263.16
+2025-06-08,FL107,Southwest,Premium Economy,325.64
+2025-06-08,FL107,Southwest,Business,472.06
+2025-06-09,FL107,Delta,Economy,343.15
+2025-06-09,FL107,Delta,Premium Economy,257.3
+2025-06-09,FL107,Delta,Business,154.9
+2025-06-09,FL107,United,Economy,518.4
+2025-06-09,FL107,United,Premium Economy,175.17
+2025-06-09,FL107,United,Business,488.61
+2025-06-09,FL107,Southwest,Economy,241.99
+2025-06-09,FL107,Southwest,Premium Economy,182.05
+2025-06-09,FL107,Southwest,Business,206.79
+2025-06-10,FL107,Delta,Economy,106.83
+2025-06-10,FL107,Delta,Premium Economy,313.41
+2025-06-10,FL107,Delta,Business,252.92
+2025-06-10,FL107,United,Economy,420.47
+2025-06-10,FL107,United,Premium Economy,297.63
+2025-06-10,FL107,United,Business,505.53
+2025-06-10,FL107,Southwest,Economy,190.33
+2025-06-10,FL107,Southwest,Premium Economy,459.94
+2025-06-10,FL107,Southwest,Business,247.08
+2025-06-11,FL107,Delta,Economy,241.16
+2025-06-11,FL107,Delta,Premium Economy,320.84
+2025-06-11,FL107,Delta,Business,465.01
+2025-06-11,FL107,United,Economy,323.06
+2025-06-11,FL107,United,Premium Economy,244.13
+2025-06-11,FL107,United,Business,143.88
+2025-06-11,FL107,Southwest,Economy,281.96
+2025-06-11,FL107,Southwest,Premium Economy,336.22
+2025-06-11,FL107,Southwest,Business,346.36
+2025-06-12,FL107,Delta,Economy,125.12
+2025-06-12,FL107,Delta,Premium Economy,98.23
+2025-06-12,FL107,Delta,Business,469.6
+2025-06-12,FL107,United,Economy,257.9
+2025-06-12,FL107,United,Premium Economy,256.4
+2025-06-12,FL107,United,Business,501.92
+2025-06-12,FL107,Southwest,Economy,285.34
+2025-06-12,FL107,Southwest,Premium Economy,514.3
+2025-06-12,FL107,Southwest,Business,233.24
+2025-06-13,FL107,Delta,Economy,385.21
+2025-06-13,FL107,Delta,Premium Economy,250.51
+2025-06-13,FL107,Delta,Business,296.53
+2025-06-13,FL107,United,Economy,138.72
+2025-06-13,FL107,United,Premium Economy,317.25
+2025-06-13,FL107,United,Business,508.78
+2025-06-13,FL107,Southwest,Economy,250.7
+2025-06-13,FL107,Southwest,Premium Economy,211.05
+2025-06-13,FL107,Southwest,Business,502.52
+2025-06-14,FL107,Delta,Economy,294.07
+2025-06-14,FL107,Delta,Premium Economy,251.33
+2025-06-14,FL107,Delta,Business,122.61
+2025-06-14,FL107,United,Economy,415.2
+2025-06-14,FL107,United,Premium Economy,272.79
+2025-06-14,FL107,United,Business,416.6
+2025-06-14,FL107,Southwest,Economy,349.75
+2025-06-14,FL107,Southwest,Premium Economy,332.52
+2025-06-14,FL107,Southwest,Business,180.26
+2025-06-15,FL107,Delta,Economy,342.48
+2025-06-15,FL107,Delta,Premium Economy,495.26
+2025-06-15,FL107,Delta,Business,207.15
+2025-06-15,FL107,United,Economy,361.79
+2025-06-15,FL107,United,Premium Economy,189.68
+2025-06-15,FL107,United,Business,274.38
+2025-06-15,FL107,Southwest,Economy,251.18
+2025-06-15,FL107,Southwest,Premium Economy,434.9
+2025-06-15,FL107,Southwest,Business,473.59
+2025-06-16,FL107,Delta,Economy,393.51
+2025-06-16,FL107,Delta,Premium Economy,131.85
+2025-06-16,FL107,Delta,Business,327.14
+2025-06-16,FL107,United,Economy,104.24
+2025-06-16,FL107,United,Premium Economy,294.82
+2025-06-16,FL107,United,Business,287.52
+2025-06-16,FL107,Southwest,Economy,349.45
+2025-06-16,FL107,Southwest,Premium Economy,213.11
+2025-06-16,FL107,Southwest,Business,150.05
+2025-06-17,FL107,Delta,Economy,173.71
+2025-06-17,FL107,Delta,Premium Economy,103.02
+2025-06-17,FL107,Delta,Business,436.39
+2025-06-17,FL107,United,Economy,390.03
+2025-06-17,FL107,United,Premium Economy,162.07
+2025-06-17,FL107,United,Business,399.75
+2025-06-17,FL107,Southwest,Economy,385.57
+2025-06-17,FL107,Southwest,Premium Economy,477.09
+2025-06-17,FL107,Southwest,Business,471.73
+2025-06-18,FL107,Delta,Economy,279.67
+2025-06-18,FL107,Delta,Premium Economy,311.46
+2025-06-18,FL107,Delta,Business,244.59
+2025-06-18,FL107,United,Economy,234.02
+2025-06-18,FL107,United,Premium Economy,214.03
+2025-06-18,FL107,United,Business,242.76
+2025-06-18,FL107,Southwest,Economy,341.0
+2025-06-18,FL107,Southwest,Premium Economy,137.49
+2025-06-18,FL107,Southwest,Business,119.18
+2025-06-19,FL107,Delta,Economy,400.98
+2025-06-19,FL107,Delta,Premium Economy,352.03
+2025-06-19,FL107,Delta,Business,117.35
+2025-06-19,FL107,United,Economy,116.29
+2025-06-19,FL107,United,Premium Economy,129.34
+2025-06-19,FL107,United,Business,473.17
+2025-06-19,FL107,Southwest,Economy,128.71
+2025-06-19,FL107,Southwest,Premium Economy,117.28
+2025-06-19,FL107,Southwest,Business,460.37
+2025-06-20,FL107,Delta,Economy,400.14
+2025-06-20,FL107,Delta,Premium Economy,174.67
+2025-06-20,FL107,Delta,Business,515.08
+2025-06-20,FL107,United,Economy,508.1
+2025-06-20,FL107,United,Premium Economy,476.4
+2025-06-20,FL107,United,Business,518.27
+2025-06-20,FL107,Southwest,Economy,378.96
+2025-06-20,FL107,Southwest,Premium Economy,507.91
+2025-06-20,FL107,Southwest,Business,121.11
+2025-05-22,FL108,Delta,Economy,421.72
+2025-05-22,FL108,Delta,Premium Economy,122.4
+2025-05-22,FL108,Delta,Business,435.38
+2025-05-22,FL108,United,Economy,339.41
+2025-05-22,FL108,United,Premium Economy,409.07
+2025-05-22,FL108,United,Business,505.63
+2025-05-22,FL108,Southwest,Economy,440.45
+2025-05-22,FL108,Southwest,Premium Economy,350.62
+2025-05-22,FL108,Southwest,Business,128.37
+2025-05-23,FL108,Delta,Economy,503.82
+2025-05-23,FL108,Delta,Premium Economy,353.63
+2025-05-23,FL108,Delta,Business,513.35
+2025-05-23,FL108,United,Economy,133.94
+2025-05-23,FL108,United,Premium Economy,302.03
+2025-05-23,FL108,United,Business,252.71
+2025-05-23,FL108,Southwest,Economy,424.34
+2025-05-23,FL108,Southwest,Premium Economy,161.22
+2025-05-23,FL108,Southwest,Business,255.6
+2025-05-24,FL108,Delta,Economy,326.32
+2025-05-24,FL108,Delta,Premium Economy,184.19
+2025-05-24,FL108,Delta,Business,213.4
+2025-05-24,FL108,United,Economy,112.16
+2025-05-24,FL108,United,Premium Economy,438.72
+2025-05-24,FL108,United,Business,428.7
+2025-05-24,FL108,Southwest,Economy,420.18
+2025-05-24,FL108,Southwest,Premium Economy,348.03
+2025-05-24,FL108,Southwest,Business,98.51
+2025-05-25,FL108,Delta,Economy,204.83
+2025-05-25,FL108,Delta,Premium Economy,289.61
+2025-05-25,FL108,Delta,Business,145.7
+2025-05-25,FL108,United,Economy,491.45
+2025-05-25,FL108,United,Premium Economy,420.69
+2025-05-25,FL108,United,Business,399.09
+2025-05-25,FL108,Southwest,Economy,112.21
+2025-05-25,FL108,Southwest,Premium Economy,267.95
+2025-05-25,FL108,Southwest,Business,121.62
+2025-05-26,FL108,Delta,Economy,284.93
+2025-05-26,FL108,Delta,Premium Economy,250.23
+2025-05-26,FL108,Delta,Business,484.0
+2025-05-26,FL108,United,Economy,447.26
+2025-05-26,FL108,United,Premium Economy,443.75
+2025-05-26,FL108,United,Business,95.09
+2025-05-26,FL108,Southwest,Economy,248.92
+2025-05-26,FL108,Southwest,Premium Economy,179.33
+2025-05-26,FL108,Southwest,Business,449.14
+2025-05-27,FL108,Delta,Economy,374.47
+2025-05-27,FL108,Delta,Premium Economy,149.56
+2025-05-27,FL108,Delta,Business,457.31
+2025-05-27,FL108,United,Economy,151.01
+2025-05-27,FL108,United,Premium Economy,155.62
+2025-05-27,FL108,United,Business,134.61
+2025-05-27,FL108,Southwest,Economy,459.71
+2025-05-27,FL108,Southwest,Premium Economy,238.34
+2025-05-27,FL108,Southwest,Business,300.76
+2025-05-28,FL108,Delta,Economy,304.18
+2025-05-28,FL108,Delta,Premium Economy,256.33
+2025-05-28,FL108,Delta,Business,257.2
+2025-05-28,FL108,United,Economy,226.05
+2025-05-28,FL108,United,Premium Economy,415.35
+2025-05-28,FL108,United,Business,184.24
+2025-05-28,FL108,Southwest,Economy,489.61
+2025-05-28,FL108,Southwest,Premium Economy,96.68
+2025-05-28,FL108,Southwest,Business,369.2
+2025-05-29,FL108,Delta,Economy,413.67
+2025-05-29,FL108,Delta,Premium Economy,356.6
+2025-05-29,FL108,Delta,Business,105.02
+2025-05-29,FL108,United,Economy,359.85
+2025-05-29,FL108,United,Premium Economy,222.94
+2025-05-29,FL108,United,Business,238.86
+2025-05-29,FL108,Southwest,Economy,169.78
+2025-05-29,FL108,Southwest,Premium Economy,421.64
+2025-05-29,FL108,Southwest,Business,197.52
+2025-05-30,FL108,Delta,Economy,92.35
+2025-05-30,FL108,Delta,Premium Economy,212.76
+2025-05-30,FL108,Delta,Business,122.14
+2025-05-30,FL108,United,Economy,321.04
+2025-05-30,FL108,United,Premium Economy,392.07
+2025-05-30,FL108,United,Business,125.68
+2025-05-30,FL108,Southwest,Economy,404.03
+2025-05-30,FL108,Southwest,Premium Economy,412.49
+2025-05-30,FL108,Southwest,Business,380.37
+2025-05-31,FL108,Delta,Economy,385.79
+2025-05-31,FL108,Delta,Premium Economy,137.15
+2025-05-31,FL108,Delta,Business,120.79
+2025-05-31,FL108,United,Economy,113.82
+2025-05-31,FL108,United,Premium Economy,113.58
+2025-05-31,FL108,United,Business,503.69
+2025-05-31,FL108,Southwest,Economy,142.21
+2025-05-31,FL108,Southwest,Premium Economy,313.7
+2025-05-31,FL108,Southwest,Business,316.38
+2025-06-01,FL108,Delta,Economy,356.56
+2025-06-01,FL108,Delta,Premium Economy,120.11
+2025-06-01,FL108,Delta,Business,275.11
+2025-06-01,FL108,United,Economy,214.78
+2025-06-01,FL108,United,Premium Economy,180.27
+2025-06-01,FL108,United,Business,419.26
+2025-06-01,FL108,Southwest,Economy,446.47
+2025-06-01,FL108,Southwest,Premium Economy,276.55
+2025-06-01,FL108,Southwest,Business,107.88
+2025-06-02,FL108,Delta,Economy,317.33
+2025-06-02,FL108,Delta,Premium Economy,359.13
+2025-06-02,FL108,Delta,Business,140.69
+2025-06-02,FL108,United,Economy,375.84
+2025-06-02,FL108,United,Premium Economy,204.99
+2025-06-02,FL108,United,Business,368.65
+2025-06-02,FL108,Southwest,Economy,510.57
+2025-06-02,FL108,Southwest,Premium Economy,312.28
+2025-06-02,FL108,Southwest,Business,393.6
+2025-06-03,FL108,Delta,Economy,400.15
+2025-06-03,FL108,Delta,Premium Economy,324.45
+2025-06-03,FL108,Delta,Business,416.59
+2025-06-03,FL108,United,Economy,350.93
+2025-06-03,FL108,United,Premium Economy,121.82
+2025-06-03,FL108,United,Business,140.84
+2025-06-03,FL108,Southwest,Economy,155.63
+2025-06-03,FL108,Southwest,Premium Economy,347.36
+2025-06-03,FL108,Southwest,Business,375.1
+2025-06-04,FL108,Delta,Economy,283.07
+2025-06-04,FL108,Delta,Premium Economy,121.92
+2025-06-04,FL108,Delta,Business,211.26
+2025-06-04,FL108,United,Economy,285.51
+2025-06-04,FL108,United,Premium Economy,515.9
+2025-06-04,FL108,United,Business,335.49
+2025-06-04,FL108,Southwest,Economy,194.1
+2025-06-04,FL108,Southwest,Premium Economy,311.15
+2025-06-04,FL108,Southwest,Business,191.84
+2025-06-05,FL108,Delta,Economy,395.75
+2025-06-05,FL108,Delta,Premium Economy,442.77
+2025-06-05,FL108,Delta,Business,205.65
+2025-06-05,FL108,United,Economy,286.24
+2025-06-05,FL108,United,Premium Economy,425.25
+2025-06-05,FL108,United,Business,441.44
+2025-06-05,FL108,Southwest,Economy,203.76
+2025-06-05,FL108,Southwest,Premium Economy,312.7
+2025-06-05,FL108,Southwest,Business,302.62
+2025-06-06,FL108,Delta,Economy,311.43
+2025-06-06,FL108,Delta,Premium Economy,286.05
+2025-06-06,FL108,Delta,Business,419.0
+2025-06-06,FL108,United,Economy,383.25
+2025-06-06,FL108,United,Premium Economy,274.14
+2025-06-06,FL108,United,Business,506.4
+2025-06-06,FL108,Southwest,Economy,391.84
+2025-06-06,FL108,Southwest,Premium Economy,391.83
+2025-06-06,FL108,Southwest,Business,230.18
+2025-06-07,FL108,Delta,Economy,488.76
+2025-06-07,FL108,Delta,Premium Economy,91.7
+2025-06-07,FL108,Delta,Business,349.29
+2025-06-07,FL108,United,Economy,137.39
+2025-06-07,FL108,United,Premium Economy,143.1
+2025-06-07,FL108,United,Business,102.33
+2025-06-07,FL108,Southwest,Economy,165.19
+2025-06-07,FL108,Southwest,Premium Economy,231.91
+2025-06-07,FL108,Southwest,Business,321.87
+2025-06-08,FL108,Delta,Economy,267.76
+2025-06-08,FL108,Delta,Premium Economy,290.29
+2025-06-08,FL108,Delta,Business,277.12
+2025-06-08,FL108,United,Economy,394.07
+2025-06-08,FL108,United,Premium Economy,508.46
+2025-06-08,FL108,United,Business,222.22
+2025-06-08,FL108,Southwest,Economy,269.77
+2025-06-08,FL108,Southwest,Premium Economy,119.38
+2025-06-08,FL108,Southwest,Business,445.33
+2025-06-09,FL108,Delta,Economy,112.58
+2025-06-09,FL108,Delta,Premium Economy,264.35
+2025-06-09,FL108,Delta,Business,167.74
+2025-06-09,FL108,United,Economy,200.87
+2025-06-09,FL108,United,Premium Economy,285.44
+2025-06-09,FL108,United,Business,369.48
+2025-06-09,FL108,Southwest,Economy,243.2
+2025-06-09,FL108,Southwest,Premium Economy,173.13
+2025-06-09,FL108,Southwest,Business,409.32
+2025-06-10,FL108,Delta,Economy,322.41
+2025-06-10,FL108,Delta,Premium Economy,154.55
+2025-06-10,FL108,Delta,Business,410.89
+2025-06-10,FL108,United,Economy,248.87
+2025-06-10,FL108,United,Premium Economy,224.98
+2025-06-10,FL108,United,Business,224.07
+2025-06-10,FL108,Southwest,Economy,476.56
+2025-06-10,FL108,Southwest,Premium Economy,442.87
+2025-06-10,FL108,Southwest,Business,250.67
+2025-06-11,FL108,Delta,Economy,131.29
+2025-06-11,FL108,Delta,Premium Economy,376.69
+2025-06-11,FL108,Delta,Business,498.26
+2025-06-11,FL108,United,Economy,301.97
+2025-06-11,FL108,United,Premium Economy,148.23
+2025-06-11,FL108,United,Business,356.93
+2025-06-11,FL108,Southwest,Economy,201.43
+2025-06-11,FL108,Southwest,Premium Economy,178.89
+2025-06-11,FL108,Southwest,Business,323.86
+2025-06-12,FL108,Delta,Economy,491.45
+2025-06-12,FL108,Delta,Premium Economy,301.45
+2025-06-12,FL108,Delta,Business,235.88
+2025-06-12,FL108,United,Economy,427.79
+2025-06-12,FL108,United,Premium Economy,141.02
+2025-06-12,FL108,United,Business,380.92
+2025-06-12,FL108,Southwest,Economy,265.39
+2025-06-12,FL108,Southwest,Premium Economy,113.53
+2025-06-12,FL108,Southwest,Business,158.56
+2025-06-13,FL108,Delta,Economy,453.49
+2025-06-13,FL108,Delta,Premium Economy,282.06
+2025-06-13,FL108,Delta,Business,191.58
+2025-06-13,FL108,United,Economy,203.43
+2025-06-13,FL108,United,Premium Economy,389.84
+2025-06-13,FL108,United,Business,196.24
+2025-06-13,FL108,Southwest,Economy,179.51
+2025-06-13,FL108,Southwest,Premium Economy,160.92
+2025-06-13,FL108,Southwest,Business,331.23
+2025-06-14,FL108,Delta,Economy,505.6
+2025-06-14,FL108,Delta,Premium Economy,277.05
+2025-06-14,FL108,Delta,Business,360.42
+2025-06-14,FL108,United,Economy,171.02
+2025-06-14,FL108,United,Premium Economy,174.15
+2025-06-14,FL108,United,Business,279.67
+2025-06-14,FL108,Southwest,Economy,421.01
+2025-06-14,FL108,Southwest,Premium Economy,414.72
+2025-06-14,FL108,Southwest,Business,256.3
+2025-06-15,FL108,Delta,Economy,295.59
+2025-06-15,FL108,Delta,Premium Economy,451.61
+2025-06-15,FL108,Delta,Business,479.99
+2025-06-15,FL108,United,Economy,428.67
+2025-06-15,FL108,United,Premium Economy,365.27
+2025-06-15,FL108,United,Business,298.3
+2025-06-15,FL108,Southwest,Economy,162.97
+2025-06-15,FL108,Southwest,Premium Economy,430.92
+2025-06-15,FL108,Southwest,Business,386.74
+2025-06-16,FL108,Delta,Economy,350.98
+2025-06-16,FL108,Delta,Premium Economy,239.65
+2025-06-16,FL108,Delta,Business,371.0
+2025-06-16,FL108,United,Economy,302.54
+2025-06-16,FL108,United,Premium Economy,114.76
+2025-06-16,FL108,United,Business,258.99
+2025-06-16,FL108,Southwest,Economy,302.58
+2025-06-16,FL108,Southwest,Premium Economy,367.89
+2025-06-16,FL108,Southwest,Business,173.3
+2025-06-17,FL108,Delta,Economy,475.83
+2025-06-17,FL108,Delta,Premium Economy,349.66
+2025-06-17,FL108,Delta,Business,502.84
+2025-06-17,FL108,United,Economy,138.59
+2025-06-17,FL108,United,Premium Economy,254.36
+2025-06-17,FL108,United,Business,471.45
+2025-06-17,FL108,Southwest,Economy,454.95
+2025-06-17,FL108,Southwest,Premium Economy,347.93
+2025-06-17,FL108,Southwest,Business,479.87
+2025-06-18,FL108,Delta,Economy,301.62
+2025-06-18,FL108,Delta,Premium Economy,261.02
+2025-06-18,FL108,Delta,Business,413.09
+2025-06-18,FL108,United,Economy,212.99
+2025-06-18,FL108,United,Premium Economy,134.74
+2025-06-18,FL108,United,Business,317.82
+2025-06-18,FL108,Southwest,Economy,139.95
+2025-06-18,FL108,Southwest,Premium Economy,478.55
+2025-06-18,FL108,Southwest,Business,167.56
+2025-06-19,FL108,Delta,Economy,233.22
+2025-06-19,FL108,Delta,Premium Economy,110.34
+2025-06-19,FL108,Delta,Business,414.91
+2025-06-19,FL108,United,Economy,295.27
+2025-06-19,FL108,United,Premium Economy,126.86
+2025-06-19,FL108,United,Business,260.21
+2025-06-19,FL108,Southwest,Economy,132.69
+2025-06-19,FL108,Southwest,Premium Economy,184.74
+2025-06-19,FL108,Southwest,Business,339.36
+2025-06-20,FL108,Delta,Economy,100.83
+2025-06-20,FL108,Delta,Premium Economy,147.54
+2025-06-20,FL108,Delta,Business,197.54
+2025-06-20,FL108,United,Economy,482.37
+2025-06-20,FL108,United,Premium Economy,125.56
+2025-06-20,FL108,United,Business,93.23
+2025-06-20,FL108,Southwest,Economy,264.63
+2025-06-20,FL108,Southwest,Premium Economy,476.65
+2025-06-20,FL108,Southwest,Business,473.97
+2025-05-22,FL109,Delta,Economy,301.79
+2025-05-22,FL109,Delta,Premium Economy,281.69
+2025-05-22,FL109,Delta,Business,105.35
+2025-05-22,FL109,United,Economy,92.42
+2025-05-22,FL109,United,Premium Economy,202.35
+2025-05-22,FL109,United,Business,417.24
+2025-05-22,FL109,Southwest,Economy,99.95
+2025-05-22,FL109,Southwest,Premium Economy,144.8
+2025-05-22,FL109,Southwest,Business,237.02
+2025-05-23,FL109,Delta,Economy,111.24
+2025-05-23,FL109,Delta,Premium Economy,459.79
+2025-05-23,FL109,Delta,Business,127.15
+2025-05-23,FL109,United,Economy,281.51
+2025-05-23,FL109,United,Premium Economy,246.24
+2025-05-23,FL109,United,Business,311.43
+2025-05-23,FL109,Southwest,Economy,426.05
+2025-05-23,FL109,Southwest,Premium Economy,270.63
+2025-05-23,FL109,Southwest,Business,444.29
+2025-05-24,FL109,Delta,Economy,412.42
+2025-05-24,FL109,Delta,Premium Economy,487.57
+2025-05-24,FL109,Delta,Business,440.77
+2025-05-24,FL109,United,Economy,170.78
+2025-05-24,FL109,United,Premium Economy,211.62
+2025-05-24,FL109,United,Business,384.01
+2025-05-24,FL109,Southwest,Economy,286.37
+2025-05-24,FL109,Southwest,Premium Economy,316.38
+2025-05-24,FL109,Southwest,Business,272.8
+2025-05-25,FL109,Delta,Economy,197.62
+2025-05-25,FL109,Delta,Premium Economy,326.81
+2025-05-25,FL109,Delta,Business,362.43
+2025-05-25,FL109,United,Economy,459.55
+2025-05-25,FL109,United,Premium Economy,186.33
+2025-05-25,FL109,United,Business,120.31
+2025-05-25,FL109,Southwest,Economy,335.94
+2025-05-25,FL109,Southwest,Premium Economy,347.35
+2025-05-25,FL109,Southwest,Business,483.66
+2025-05-26,FL109,Delta,Economy,307.94
+2025-05-26,FL109,Delta,Premium Economy,263.43
+2025-05-26,FL109,Delta,Business,498.86
+2025-05-26,FL109,United,Economy,179.62
+2025-05-26,FL109,United,Premium Economy,166.39
+2025-05-26,FL109,United,Business,360.38
+2025-05-26,FL109,Southwest,Economy,298.48
+2025-05-26,FL109,Southwest,Premium Economy,258.47
+2025-05-26,FL109,Southwest,Business,96.54
+2025-05-27,FL109,Delta,Economy,230.98
+2025-05-27,FL109,Delta,Premium Economy,101.62
+2025-05-27,FL109,Delta,Business,492.88
+2025-05-27,FL109,United,Economy,149.88
+2025-05-27,FL109,United,Premium Economy,184.58
+2025-05-27,FL109,United,Business,246.77
+2025-05-27,FL109,Southwest,Economy,494.45
+2025-05-27,FL109,Southwest,Premium Economy,421.72
+2025-05-27,FL109,Southwest,Business,199.87
+2025-05-28,FL109,Delta,Economy,445.36
+2025-05-28,FL109,Delta,Premium Economy,301.77
+2025-05-28,FL109,Delta,Business,518.8
+2025-05-28,FL109,United,Economy,101.57
+2025-05-28,FL109,United,Premium Economy,336.6
+2025-05-28,FL109,United,Business,200.1
+2025-05-28,FL109,Southwest,Economy,361.54
+2025-05-28,FL109,Southwest,Premium Economy,234.55
+2025-05-28,FL109,Southwest,Business,341.74
+2025-05-29,FL109,Delta,Economy,226.99
+2025-05-29,FL109,Delta,Premium Economy,177.05
+2025-05-29,FL109,Delta,Business,281.68
+2025-05-29,FL109,United,Economy,295.7
+2025-05-29,FL109,United,Premium Economy,337.09
+2025-05-29,FL109,United,Business,145.22
+2025-05-29,FL109,Southwest,Economy,103.98
+2025-05-29,FL109,Southwest,Premium Economy,215.2
+2025-05-29,FL109,Southwest,Business,282.34
+2025-05-30,FL109,Delta,Economy,306.79
+2025-05-30,FL109,Delta,Premium Economy,146.03
+2025-05-30,FL109,Delta,Business,370.43
+2025-05-30,FL109,United,Economy,119.41
+2025-05-30,FL109,United,Premium Economy,329.06
+2025-05-30,FL109,United,Business,124.13
+2025-05-30,FL109,Southwest,Economy,514.03
+2025-05-30,FL109,Southwest,Premium Economy,149.32
+2025-05-30,FL109,Southwest,Business,161.62
+2025-05-31,FL109,Delta,Economy,218.94
+2025-05-31,FL109,Delta,Premium Economy,160.95
+2025-05-31,FL109,Delta,Business,385.3
+2025-05-31,FL109,United,Economy,418.6
+2025-05-31,FL109,United,Premium Economy,360.34
+2025-05-31,FL109,United,Business,97.72
+2025-05-31,FL109,Southwest,Economy,233.6
+2025-05-31,FL109,Southwest,Premium Economy,262.02
+2025-05-31,FL109,Southwest,Business,432.84
+2025-06-01,FL109,Delta,Economy,241.61
+2025-06-01,FL109,Delta,Premium Economy,500.68
+2025-06-01,FL109,Delta,Business,289.67
+2025-06-01,FL109,United,Economy,264.27
+2025-06-01,FL109,United,Premium Economy,116.88
+2025-06-01,FL109,United,Business,279.87
+2025-06-01,FL109,Southwest,Economy,402.98
+2025-06-01,FL109,Southwest,Premium Economy,448.18
+2025-06-01,FL109,Southwest,Business,304.57
+2025-06-02,FL109,Delta,Economy,265.93
+2025-06-02,FL109,Delta,Premium Economy,353.11
+2025-06-02,FL109,Delta,Business,490.47
+2025-06-02,FL109,United,Economy,308.32
+2025-06-02,FL109,United,Premium Economy,397.43
+2025-06-02,FL109,United,Business,467.89
+2025-06-02,FL109,Southwest,Economy,430.8
+2025-06-02,FL109,Southwest,Premium Economy,185.37
+2025-06-02,FL109,Southwest,Business,182.11
+2025-06-03,FL109,Delta,Economy,432.65
+2025-06-03,FL109,Delta,Premium Economy,489.43
+2025-06-03,FL109,Delta,Business,475.41
+2025-06-03,FL109,United,Economy,344.64
+2025-06-03,FL109,United,Premium Economy,506.25
+2025-06-03,FL109,United,Business,467.3
+2025-06-03,FL109,Southwest,Economy,390.1
+2025-06-03,FL109,Southwest,Premium Economy,398.83
+2025-06-03,FL109,Southwest,Business,481.97
+2025-06-04,FL109,Delta,Economy,170.49
+2025-06-04,FL109,Delta,Premium Economy,118.58
+2025-06-04,FL109,Delta,Business,209.28
+2025-06-04,FL109,United,Economy,313.18
+2025-06-04,FL109,United,Premium Economy,483.9
+2025-06-04,FL109,United,Business,426.55
+2025-06-04,FL109,Southwest,Economy,183.22
+2025-06-04,FL109,Southwest,Premium Economy,131.22
+2025-06-04,FL109,Southwest,Business,315.67
+2025-06-05,FL109,Delta,Economy,225.53
+2025-06-05,FL109,Delta,Premium Economy,477.93
+2025-06-05,FL109,Delta,Business,171.32
+2025-06-05,FL109,United,Economy,369.03
+2025-06-05,FL109,United,Premium Economy,428.06
+2025-06-05,FL109,United,Business,374.63
+2025-06-05,FL109,Southwest,Economy,143.93
+2025-06-05,FL109,Southwest,Premium Economy,98.21
+2025-06-05,FL109,Southwest,Business,231.02
+2025-06-06,FL109,Delta,Economy,136.48
+2025-06-06,FL109,Delta,Premium Economy,242.38
+2025-06-06,FL109,Delta,Business,195.07
+2025-06-06,FL109,United,Economy,261.72
+2025-06-06,FL109,United,Premium Economy,271.24
+2025-06-06,FL109,United,Business,96.11
+2025-06-06,FL109,Southwest,Economy,481.99
+2025-06-06,FL109,Southwest,Premium Economy,405.13
+2025-06-06,FL109,Southwest,Business,139.87
+2025-06-07,FL109,Delta,Economy,406.81
+2025-06-07,FL109,Delta,Premium Economy,404.32
+2025-06-07,FL109,Delta,Business,173.6
+2025-06-07,FL109,United,Economy,378.37
+2025-06-07,FL109,United,Premium Economy,117.14
+2025-06-07,FL109,United,Business,207.94
+2025-06-07,FL109,Southwest,Economy,297.34
+2025-06-07,FL109,Southwest,Premium Economy,153.99
+2025-06-07,FL109,Southwest,Business,397.75
+2025-06-08,FL109,Delta,Economy,287.99
+2025-06-08,FL109,Delta,Premium Economy,390.83
+2025-06-08,FL109,Delta,Business,505.66
+2025-06-08,FL109,United,Economy,398.03
+2025-06-08,FL109,United,Premium Economy,128.69
+2025-06-08,FL109,United,Business,171.44
+2025-06-08,FL109,Southwest,Economy,393.66
+2025-06-08,FL109,Southwest,Premium Economy,126.54
+2025-06-08,FL109,Southwest,Business,477.77
+2025-06-09,FL109,Delta,Economy,139.69
+2025-06-09,FL109,Delta,Premium Economy,410.95
+2025-06-09,FL109,Delta,Business,424.03
+2025-06-09,FL109,United,Economy,267.77
+2025-06-09,FL109,United,Premium Economy,487.69
+2025-06-09,FL109,United,Business,100.7
+2025-06-09,FL109,Southwest,Economy,128.16
+2025-06-09,FL109,Southwest,Premium Economy,511.51
+2025-06-09,FL109,Southwest,Business,346.37
+2025-06-10,FL109,Delta,Economy,462.14
+2025-06-10,FL109,Delta,Premium Economy,370.41
+2025-06-10,FL109,Delta,Business,204.77
+2025-06-10,FL109,United,Economy,445.35
+2025-06-10,FL109,United,Premium Economy,159.83
+2025-06-10,FL109,United,Business,359.93
+2025-06-10,FL109,Southwest,Economy,324.94
+2025-06-10,FL109,Southwest,Premium Economy,401.92
+2025-06-10,FL109,Southwest,Business,379.68
+2025-06-11,FL109,Delta,Economy,486.33
+2025-06-11,FL109,Delta,Premium Economy,478.69
+2025-06-11,FL109,Delta,Business,307.51
+2025-06-11,FL109,United,Economy,319.09
+2025-06-11,FL109,United,Premium Economy,386.57
+2025-06-11,FL109,United,Business,108.28
+2025-06-11,FL109,Southwest,Economy,457.87
+2025-06-11,FL109,Southwest,Premium Economy,140.55
+2025-06-11,FL109,Southwest,Business,112.01
+2025-06-12,FL109,Delta,Economy,379.54
+2025-06-12,FL109,Delta,Premium Economy,261.53
+2025-06-12,FL109,Delta,Business,253.12
+2025-06-12,FL109,United,Economy,339.54
+2025-06-12,FL109,United,Premium Economy,405.52
+2025-06-12,FL109,United,Business,427.27
+2025-06-12,FL109,Southwest,Economy,217.69
+2025-06-12,FL109,Southwest,Premium Economy,98.33
+2025-06-12,FL109,Southwest,Business,151.71
+2025-06-13,FL109,Delta,Economy,208.62
+2025-06-13,FL109,Delta,Premium Economy,336.57
+2025-06-13,FL109,Delta,Business,191.84
+2025-06-13,FL109,United,Economy,243.38
+2025-06-13,FL109,United,Premium Economy,243.32
+2025-06-13,FL109,United,Business,186.8
+2025-06-13,FL109,Southwest,Economy,245.23
+2025-06-13,FL109,Southwest,Premium Economy,138.31
+2025-06-13,FL109,Southwest,Business,481.72
+2025-06-14,FL109,Delta,Economy,256.27
+2025-06-14,FL109,Delta,Premium Economy,295.43
+2025-06-14,FL109,Delta,Business,442.34
+2025-06-14,FL109,United,Economy,305.31
+2025-06-14,FL109,United,Premium Economy,398.44
+2025-06-14,FL109,United,Business,142.96
+2025-06-14,FL109,Southwest,Economy,366.82
+2025-06-14,FL109,Southwest,Premium Economy,486.23
+2025-06-14,FL109,Southwest,Business,269.79
+2025-06-15,FL109,Delta,Economy,106.46
+2025-06-15,FL109,Delta,Premium Economy,356.7
+2025-06-15,FL109,Delta,Business,443.99
+2025-06-15,FL109,United,Economy,492.71
+2025-06-15,FL109,United,Premium Economy,131.42
+2025-06-15,FL109,United,Business,455.93
+2025-06-15,FL109,Southwest,Economy,339.83
+2025-06-15,FL109,Southwest,Premium Economy,134.48
+2025-06-15,FL109,Southwest,Business,255.86
+2025-06-16,FL109,Delta,Economy,147.53
+2025-06-16,FL109,Delta,Premium Economy,440.25
+2025-06-16,FL109,Delta,Business,229.11
+2025-06-16,FL109,United,Economy,263.36
+2025-06-16,FL109,United,Premium Economy,99.79
+2025-06-16,FL109,United,Business,113.97
+2025-06-16,FL109,Southwest,Economy,200.21
+2025-06-16,FL109,Southwest,Premium Economy,122.64
+2025-06-16,FL109,Southwest,Business,236.38
+2025-06-17,FL109,Delta,Economy,321.39
+2025-06-17,FL109,Delta,Premium Economy,151.03
+2025-06-17,FL109,Delta,Business,255.61
+2025-06-17,FL109,United,Economy,304.59
+2025-06-17,FL109,United,Premium Economy,515.21
+2025-06-17,FL109,United,Business,279.65
+2025-06-17,FL109,Southwest,Economy,192.46
+2025-06-17,FL109,Southwest,Premium Economy,414.54
+2025-06-17,FL109,Southwest,Business,440.53
+2025-06-18,FL109,Delta,Economy,265.6
+2025-06-18,FL109,Delta,Premium Economy,399.37
+2025-06-18,FL109,Delta,Business,452.22
+2025-06-18,FL109,United,Economy,165.66
+2025-06-18,FL109,United,Premium Economy,236.44
+2025-06-18,FL109,United,Business,139.87
+2025-06-18,FL109,Southwest,Economy,129.95
+2025-06-18,FL109,Southwest,Premium Economy,266.72
+2025-06-18,FL109,Southwest,Business,205.33
+2025-06-19,FL109,Delta,Economy,458.7
+2025-06-19,FL109,Delta,Premium Economy,506.39
+2025-06-19,FL109,Delta,Business,379.59
+2025-06-19,FL109,United,Economy,463.42
+2025-06-19,FL109,United,Premium Economy,156.84
+2025-06-19,FL109,United,Business,433.38
+2025-06-19,FL109,Southwest,Economy,422.37
+2025-06-19,FL109,Southwest,Premium Economy,100.64
+2025-06-19,FL109,Southwest,Business,321.61
+2025-06-20,FL109,Delta,Economy,383.06
+2025-06-20,FL109,Delta,Premium Economy,179.04
+2025-06-20,FL109,Delta,Business,455.0
+2025-06-20,FL109,United,Economy,503.23
+2025-06-20,FL109,United,Premium Economy,394.52
+2025-06-20,FL109,United,Business,245.86
+2025-06-20,FL109,Southwest,Economy,389.64
+2025-06-20,FL109,Southwest,Premium Economy,333.16
+2025-06-20,FL109,Southwest,Business,307.47
